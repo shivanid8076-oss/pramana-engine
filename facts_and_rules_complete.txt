@@ -1,0 +1,2807 @@
+=================================================================
+NYAYA PRAMANA ENGINE — COMPLETE FACTS & RULES REPORT
+Total Facts: 737  |  Total Rules: 141
+=================================================================
+
+─────────────────────────────────────────────────────────────────
+[PRATYAKSHA (Direct Perception)]  —  93 facts
+─────────────────────────────────────────────────────────────────
+    1. Sky is blue
+       Source     : Direct observation
+       Confidence : 97%
+    2. Fire produces smoke
+       Source     : Direct observation
+       Confidence : 95%
+    3. Socrates is a man
+       Source     : Historical record
+       Confidence : 90%
+    4. Where there is smoke there is fire is a classic vyapti
+       Source     : Direct observation
+       Confidence : 99%
+    5. Fire is hot
+       Source     : Direct observation
+       Confidence : 99%
+    6. Snow is cold
+       Source     : Direct observation
+       Confidence : 99%
+    7. Sun rises in the east
+       Source     : Direct observation
+       Confidence : 99%
+    8. Smoke rises upward
+       Source     : Direct observation
+       Confidence : 97%
+    9. Water flows downhill
+       Source     : Direct observation
+       Confidence : 99%
+   10. The pot is on the floor
+       Source     : Direct observation
+       Confidence : 95%
+   11. Where there is fire there is heat
+       Source     : Direct observation
+       Confidence : 99%
+   12. Mountain has smoke
+       Source     : Direct observation
+       Confidence : 95%
+   13. Kitchen has smoke
+       Source     : Direct observation
+       Confidence : 93%
+   14. Pot is made of parts
+       Source     : Direct observation
+       Confidence : 95%
+   15. No case of smoke without fire is known
+       Source     : Extensive observation
+       Confidence : 93%
+   16. I see the pot on the table
+       Source     : Direct perception
+       Confidence : 99%
+   17. I see smoke on the mountain
+       Source     : Direct perception
+       Confidence : 97%
+   18. Redness is a guna quality of fire
+       Source     : Direct observation
+       Confidence : 92%
+   19. Fluidity is a guna quality of water
+       Source     : Direct observation
+       Confidence : 92%
+   20. Five external senses are eyes ears nose tongue and skin
+       Source     : Direct observation
+       Confidence : 99%
+   21. Eye perceives colour and form rupa
+       Source     : Direct observation
+       Confidence : 99%
+   22. Ear perceives sound shabda
+       Source     : Direct observation
+       Confidence : 99%
+   23. Nose perceives smell gandha
+       Source     : Direct observation
+       Confidence : 99%
+   24. Tongue perceives taste rasa
+       Source     : Direct observation
+       Confidence : 99%
+   25. Skin perceives touch sparsha
+       Source     : Direct observation
+       Confidence : 99%
+   26. Classic smoke-fire vyapti is established by repeated observation
+       Source     : Repeated experiment
+       Confidence : 99%
+   27. Body is impermanent and dies at end of lifespan
+       Source     : Direct observation
+       Confidence : 99%
+   28. Smoke is always accompanied by fire
+       Source     : Repeated experiment
+       Confidence : 99%
+   29. Fire is always accompanied by heat
+       Source     : Repeated experiment
+       Confidence : 99%
+   30. Smoke rises upward naturally
+       Source     : Direct observation
+       Confidence : 99%
+   31. Fire produces light and heat
+       Source     : Direct observation
+       Confidence : 99%
+   32. The mountain Vindhya has smoke
+       Source     : Direct observation
+       Confidence : 95%
+   33. The kitchen is the sapaksha where both smoke and fire are present
+       Source     : Direct observation
+       Confidence : 97%
+   34. The lake is the vipaksha where neither smoke nor fire is present
+       Source     : Direct observation
+       Confidence : 97%
+   35. Fire produces ash after burning
+       Source     : Direct observation
+       Confidence : 97%
+   36. Fire consumes fuel to sustain itself
+       Source     : Direct observation
+       Confidence : 97%
+   37. Fire spreads if not contained
+       Source     : Direct observation
+       Confidence : 95%
+   38. Cold objects do not produce smoke
+       Source     : Repeated experiment
+       Confidence : 95%
+   39. All observed cases of smoke have been accompanied by fire
+       Source     : Repeated experiment
+       Confidence : 97%
+   40. No case of smoke without fire has ever been observed
+       Source     : Repeated experiment
+       Confidence : 95%
+   41. The pot is an object made by a potter
+       Source     : Direct observation
+       Confidence : 99%
+   42. The pot is made of clay
+       Source     : Direct observation
+       Confidence : 99%
+   43. The pot is made of parts: base sides rim
+       Source     : Direct observation
+       Confidence : 97%
+   44. The pot can be broken and destroyed
+       Source     : Direct observation
+       Confidence : 99%
+   45. The pot holds water
+       Source     : Direct observation
+       Confidence : 97%
+   46. The pot rests on the floor
+       Source     : Direct observation
+       Confidence : 97%
+   47. The mountain has smoke visible from a distance
+       Source     : Direct observation
+       Confidence : 95%
+   48. The mountain is a large mass of rock and earth
+       Source     : Direct observation
+       Confidence : 99%
+   49. Mountains are permanent natural objects unlike pots
+       Source     : Direct observation
+       Confidence : 90%
+   50. Sound is produced by effort and contact
+       Source     : Direct observation
+       Confidence : 97%
+   51. Sound is heard and then ceases to be heard
+       Source     : Direct observation
+       Confidence : 97%
+   52. Sound vanishes after being produced
+       Source     : Direct observation
+       Confidence : 95%
+   53. Sound does not persist like space
+       Source     : Direct observation
+       Confidence : 92%
+   54. Beating a drum produces new sound each time
+       Source     : Direct observation
+       Confidence : 95%
+   55. The sound disappears when the drum stops being beaten
+       Source     : Direct observation
+       Confidence : 97%
+   56. Sound travels through space and can be heard from a distance
+       Source     : Direct observation
+       Confidence : 95%
+   57. The sky appears blue due to light scattering
+       Source     : Direct observation
+       Confidence : 95%
+   58. Ice is cold to the touch
+       Source     : Direct observation
+       Confidence : 99%
+   59. Water boils at high temperature
+       Source     : Repeated experiment
+       Confidence : 99%
+   60. The sun rises every morning without exception
+       Source     : Direct observation
+       Confidence : 99%
+   61. The moon waxes and wanes in a monthly cycle
+       Source     : Direct observation
+       Confidence : 99%
+   62. Seeds produce plants of their own kind
+       Source     : Repeated experiment
+       Confidence : 99%
+   63. Rain comes from clouds
+       Source     : Direct observation
+       Confidence : 95%
+   64. All rivers flow towards the sea
+       Source     : Direct observation
+       Confidence : 93%
+   65. Iron expands when heated
+       Source     : Repeated experiment
+       Confidence : 97%
+   66. All living beings require water to survive
+       Source     : Repeated experiment
+       Confidence : 99%
+   67. All living beings require food to sustain the body
+       Source     : Repeated experiment
+       Confidence : 99%
+   68. Plants grow towards sunlight
+       Source     : Repeated experiment
+       Confidence : 97%
+   69. Shadows are produced by objects blocking light
+       Source     : Direct observation
+       Confidence : 99%
+   70. A straight stick appears bent in water due to refraction
+       Source     : Direct observation
+       Confidence : 97%
+   71. The rope appears as a snake in dim light
+       Source     : Direct observation
+       Confidence : 90%
+   72. Desert mirage appears as water
+       Source     : Direct observation
+       Confidence : 90%
+   73. Gold is yellow and shining
+       Source     : Direct observation
+       Confidence : 99%
+   74. Silver is white and lustrous
+       Source     : Direct observation
+       Confidence : 99%
+   75. A magnet attracts iron
+       Source     : Repeated experiment
+       Confidence : 99%
+   76. The flower is red
+       Source     : Direct observation
+       Confidence : 99%
+   77. The sugar is sweet
+       Source     : Direct observation
+       Confidence : 99%
+   78. The stone is hard
+       Source     : Direct observation
+       Confidence : 99%
+   79. The music is pleasant
+       Source     : Direct observation
+       Confidence : 95%
+   80. The fire burns the finger
+       Source     : Direct observation
+       Confidence : 99%
+   81. The ice melts in the sun
+       Source     : Direct observation
+       Confidence : 99%
+   82. The bird flies through the air
+       Source     : Direct observation
+       Confidence : 99%
+   83. The fish lives in water
+       Source     : Direct observation
+       Confidence : 99%
+   84. The tree has roots trunk branches and leaves
+       Source     : Direct observation
+       Confidence : 99%
+   85. The fruit falls from the tree
+       Source     : Direct observation
+       Confidence : 99%
+   86. Lightning is followed by thunder
+       Source     : Direct observation
+       Confidence : 97%
+   87. The tide rises and falls with the moon
+       Source     : Direct observation
+       Confidence : 93%
+   88. The compass needle points north
+       Source     : Repeated experiment
+       Confidence : 99%
+   89. Where there is life there is breath
+       Source     : Repeated experiment
+       Confidence : 99%
+   90. not The rope is a snake
+       Source     : Correct perception
+       Confidence : 99%
+   91. not The mirage contains real water
+       Source     : Correct perception
+       Confidence : 97%
+   92. not Fire is cold
+       Source     : Repeated experiment
+       Confidence : 99%
+   93. not Ice is hot
+       Source     : Repeated experiment
+       Confidence : 99%
+
+─────────────────────────────────────────────────────────────────
+[ANUMANA (Inference)]  —  36 facts
+─────────────────────────────────────────────────────────────────
+    1. Smoke indicates fire
+       Source     : Vyapti (pervasion)
+       Confidence : 90%
+    2. Mountain has fire
+       Source     : Inferred from smoke
+       Confidence : 90%
+    3. All men are mortal
+       Source     : Universal generalisation
+       Confidence : 90%
+    4. Socrates is mortal
+       Source     : Derived from syllogism
+       Confidence : 85%
+    5. The mountain has smoke therefore the mountain has fire
+       Source     : Syllogism from vyapti
+       Confidence : 93%
+    6. The kitchen has fire because it has smoke
+       Source     : Vyapti inference
+       Confidence : 93%
+    7. The fire is on the mountain
+       Source     : Inferred from smoke
+       Confidence : 90%
+    8. not Sound is eternal
+       Source     : Nyaya proof
+       Confidence : 97%
+    9. Kitchen has fire
+       Source     : Inferred
+       Confidence : 90%
+   10. Pot is impermanent
+       Source     : From parts
+       Confidence : 90%
+   11. Wherever there is smoke there is fire
+       Source     : Repeated obs vyapti
+       Confidence : 97%
+   12. Classic inference: mountain has fire because it has smoke
+       Source     : Vyapti
+       Confidence : 95%
+   13. Sound is eternal is a viruddha hetu since sound is produced
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+   14. Using produced-ness to prove eternality is viruddha
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+   15. Where there is smoke there is fire: this is the classic vyapti
+       Source     : Nyaya tradition
+       Confidence : 99%
+   16. The mountain therefore has fire
+       Source     : Smoke-fire vyapti
+       Confidence : 93%
+   17. Fire causes smoke through the burning process
+       Source     : Causal inference
+       Confidence : 95%
+   18. The pot is impermanent because it is made of parts
+       Source     : Nyaya inference
+       Confidence : 95%
+   19. All composite objects like the pot are impermanent
+       Source     : Repeated experiment
+       Confidence : 95%
+   20. The mountain is inferred to have fire
+       Source     : Smoke-fire inference
+       Confidence : 93%
+   21. Sound is impermanent anitya because it is produced
+       Source     : Nyaya proof
+       Confidence : 95%
+   22. Sound being a quality must be impermanent unlike substance
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+   23. Clouds are formed from water vapour
+       Source     : Meteorology
+       Confidence : 92%
+   24. Socrates is mortal follows by modus ponens
+       Source     : Syllogism
+       Confidence : 97%
+   25. Imbalance of doshas causes disease
+       Source     : Charaka Samhita
+       Confidence : 90%
+   26. Diagnosis requires inference from symptoms to cause
+       Source     : Charaka Samhita
+       Confidence : 90%
+   27. Fever with sweating indicates pitta imbalance
+       Source     : Charaka Samhita
+       Confidence : 85%
+   28. This person is breathing therefore this person is alive
+       Source     : Inference
+       Confidence : 97%
+   29. The ground is wet therefore it has rained
+       Source     : Inference
+       Confidence : 90%
+   30. The tree has rings therefore it is old
+       Source     : Dendrology
+       Confidence : 93%
+   31. The fossil bones indicate a large animal lived here
+       Source     : Paleontology
+       Confidence : 90%
+   32. The elevated temperature indicates infection
+       Source     : Medicine
+       Confidence : 88%
+   33. The footprints indicate an animal passed through
+       Source     : Inference
+       Confidence : 95%
+   34. The cracked vessel will leak water
+       Source     : Inference
+       Confidence : 92%
+   35. The dark clouds indicate rain is coming
+       Source     : Inference
+       Confidence : 88%
+   36. not Testimony is always reliable
+       Source     : Critical reasoning
+       Confidence : 88%
+
+─────────────────────────────────────────────────────────────────
+[SHABDA (Testimony / Scripture)]  —  589 facts
+─────────────────────────────────────────────────────────────────
+    1. Valid knowledge requires evidence
+       Source     : Nyāya Sūtra 1.1.1
+       Confidence : 92%
+    2. Perception is the primary pramana
+       Source     : Gautama Nyāya Sūtra
+       Confidence : 90%
+    3. Knowledge by absence is valid
+       Source     : Nyāya Sūtra
+       Confidence : 80%
+    4. Pramana is a valid source of knowledge
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+    5. There are four types of pramana in Nyaya philosophy
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+    6. Pratyaksha is direct perception through the senses
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+    7. Anumana is inference based on vyapti
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+    8. Upamana is knowledge by comparison or analogy
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+    9. Shabda is verbal testimony from a reliable source
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+   10. Anupalabdhi is knowledge through non-apprehension
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 95%
+   11. Pratyaksha yields the highest confidence among pramanas
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   12. Anumana requires a known vyapti to be valid
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   13. Shabda pramana depends on the credibility of the speaker
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 92%
+   14. Upamana involves recognising similarity between known and unknown
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 90%
+   15. Anupalabdhi establishes absence of a thing
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 90%
+   16. All five pramanas together cover all valid knowledge
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 92%
+   17. Pramana produces prama which is true and certain knowledge
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 93%
+   18. False knowledge is called aprama or bhrama
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 90%
+   19. Memory is not a pramana because it is not fresh knowledge
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 88%
+   20. Doubt is absence of pramana regarding a subject
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 88%
+   21. Pramana prameya samsaya prayojana drishtanta siddhanta avayava tarka nirnaya vada jalpa vitanda hetvabhasa chala jati nigrahasthana padarthah
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+   22. The sixteen padarthas of Nyaya are pramana prameya and fourteen others
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+   23. Prameya means the object of valid knowledge
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 97%
+   24. Samsaya means doubt about an object
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 97%
+   25. Prayojana is the purpose or motive behind enquiry
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   26. Drishtanta is an example used to illustrate a point
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   27. Siddhanta is a settled conclusion or established tenet
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   28. Avayava are the five members of a syllogism
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 97%
+   29. Tarka is hypothetical reasoning used to support inference
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 93%
+   30. Nirnaya is the final ascertainment of truth
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 93%
+   31. Vada is honest debate aimed at truth
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 90%
+   32. Jalpa is a debate aimed at winning not truth
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 90%
+   33. Vitanda is destructive criticism without a positive thesis
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 90%
+   34. Hetvabhasa is a fallacious reason or pseudo-hetu
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   35. Chala is verbal quibbling or equivocation
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 88%
+   36. Jati is futile objection based on mere similarity
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 88%
+   37. Nigrahasthana is a ground for defeat in debate
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 88%
+   38. Liberation moksha is the ultimate goal in Nyaya philosophy
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   39. Correct knowledge of the sixteen padarthas leads to liberation
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 92%
+   40. Anumana has five members: pratijña hetu udaharana upanaya nigamana
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+   41. Pratijña is the proposition or thesis to be proved
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 97%
+   42. Hetu is the reason or middle term of the syllogism
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 97%
+   43. Udaharana is the general rule with an example
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 97%
+   44. Upanaya is the application of the rule to the case
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 97%
+   45. Nigamana is the conclusion drawn from the above
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 97%
+   46. Vyapti is universal concomitance between hetu and sadhya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+   47. Vyapti must be established by repeated observation
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   48. Paksha is the subject of the inference
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   49. Sadhya is the probandum or what is to be proved
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   50. Linga is the probans or the mark used in inference
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   51. Sapaksha is similar case that supports vyapti
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 92%
+   52. Vipaksha is dissimilar case that would invalidate vyapti
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 92%
+   53. Anvayi vyapti is positive concomitance
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 92%
+   54. Vyatireki vyapti is negative concomitance
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 92%
+   55. Kevalanvayi hetu is present in all positive cases
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 90%
+   56. Kevala vyatireki hetu is proved only by absence
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 90%
+   57. Anvayi vyatireki hetu uses both positive and negative concomitance
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 90%
+   58. Savyabhichara hetu is too wide and covers negative cases too
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   59. Viruddha hetu proves the opposite of what is intended
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   60. Satpratipaksha hetu is counterbalanced by an equal hetu
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   61. Asiddha hetu has an unproved probans
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   62. Badhita hetu is contradicted by stronger evidence
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   63. Pratyaksha arises from contact of sense organ with object
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+   64. There are five sense organs: eyes ears nose tongue skin
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 99%
+   65. The mind manas is also a sense organ in Nyaya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 97%
+   66. Nirvikalpaka pratyaksha is indeterminate perception
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   67. Savikalpaka pratyaksha is determinate qualified perception
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 95%
+   68. Nirvikalpaka perception has no conceptual construction
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 93%
+   69. Savikalpaka perception identifies object with name and quality
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 93%
+   70. Alaukika pratyaksha is extraordinary perception
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 90%
+   71. Samanya lakshana is perception of a universal class
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 90%
+   72. Jnana lakshana is perception through memory association
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 90%
+   73. Yogaja pratyaksha is yogic direct perception of all things
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 88%
+   74. Atman self is one of the twelve prameyas in Nyaya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   75. Sharira body is a prameya in Nyaya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   76. Indriya sense organs are prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   77. Artha objects of sense are prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   78. Buddhi cognition is a prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   79. Manas inner sense is a prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   80. Pravritti activity is a prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   81. Dosha defect is a prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   82. Pretyabhava rebirth is a prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   83. Phala fruit of action is a prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   84. Duhkha suffering is a prameya
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 93%
+   85. Apavarga liberation is a prameya and the goal
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 95%
+   86. The self atman is eternal and different from the body
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 92%
+   87. The self is the knower of pleasure and pain
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 92%
+   88. Manas is atomic and single per person
+       Source     : Nyāya Bhāṣya (Vātsyāyana)
+       Confidence : 90%
+   89. The self continues after death and is reborn
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 88%
+   90. Vaisheshika recognises six padarthas: dravya guna karma samanya vishesha samavaya
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 97%
+   91. Dravya substance is the fundamental category in Vaisheshika
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 97%
+   92. There are nine dravyas: earth water fire air ether time space self manas
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 97%
+   93. Guna quality inheres in substance
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 95%
+   94. Karma action is the cause of conjunction and disjunction
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 95%
+   95. Samanya universality is what makes class membership possible
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 93%
+   96. Vishesha ultimate differentiator distinguishes eternal atoms
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 93%
+   97. Samavaya inherence is the eternal relation between whole and parts
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 93%
+   98. Atoms paramanu are the smallest indivisible substances
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 93%
+   99. All material objects are made of atoms
+       Source     : Vaiśeṣika Sūtra (Kaṇāda)
+       Confidence : 90%
+  100. Absence abhava is added as a seventh category in later Vaisheshika
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 90%
+  101. Nyaya and Vaisheshika are allied schools often combined as Nyaya-Vaisheshika
+       Source     : Nyāyamañjarī (Jayanta Bhaṭṭa)
+       Confidence : 93%
+  102. Samkhya recognises only three pramanas: pratyaksha anumana and shabda
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 95%
+  103. Prakriti is the primordial matter in Samkhya
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 95%
+  104. Purusha is pure consciousness in Samkhya
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 95%
+  105. Prakriti has three gunas: sattva rajas tamas
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 97%
+  106. Sattva is the quality of clarity and goodness
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 95%
+  107. Rajas is the quality of activity and passion
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 95%
+  108. Tamas is the quality of inertia and darkness
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 95%
+  109. Mahat or buddhi is the first evolute of prakriti
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 93%
+  110. Ahamkara ego evolves from mahat
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 93%
+  111. Liberation in Samkhya is discrimination between purusha and prakriti
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 92%
+  112. Unlike Nyaya Samkhya does not accept a creator God Ishvara
+       Source     : Sāṃkhya Kārikā (Īśvarakṛṣṇa)
+       Confidence : 90%
+  113. Nyaya accepts Ishvara as the creator and efficient cause
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 92%
+  114. not Atman is identical to body
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  115. not Prakriti is conscious
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  116. not Liberation is impossible
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  117. Sound is produced by effort
+       Source     : Tarkasangraha
+       Confidence : 95%
+  118. Sound is impermanent
+       Source     : Tarkasangraha
+       Confidence : 95%
+  119. Sound is not eternal
+       Source     : Nyaya Sutra
+       Confidence : 95%
+  120. All objects made of parts are impermanent
+       Source     : Tarkasangraha
+       Confidence : 92%
+  121. Smoke is the linga mark of fire
+       Source     : Tarkasangraha
+       Confidence : 95%
+  122. Mountain is the paksha subject
+       Source     : Tarkasangraha
+       Confidence : 93%
+  123. Kitchen is the sapaksha similar instance
+       Source     : Tarkasangraha
+       Confidence : 93%
+  124. Lake is the vipaksha dissimilar instance
+       Source     : Tarkasangraha
+       Confidence : 93%
+  125. A gavaya wild ox is like a cow
+       Source     : Upamana
+       Confidence : 80%
+  126. Earth is a dravya substance
+       Source     : Vaisheshika Sutra
+       Confidence : 95%
+  127. Water is a dravya substance
+       Source     : Vaisheshika Sutra
+       Confidence : 95%
+  128. Fire is a dravya substance
+       Source     : Vaisheshika Sutra
+       Confidence : 95%
+  129. Atman self is eternal and imperishable
+       Source     : Nyaya Sutra
+       Confidence : 93%
+  130. Atman is distinct from the body
+       Source     : Nyaya Sutra
+       Confidence : 93%
+  131. Atman experiences pleasure and pain
+       Source     : Nyaya Bhashya
+       Confidence : 90%
+  132. Correct knowledge removes ignorance
+       Source     : Nyaya Sutra
+       Confidence : 90%
+  133. Removal of ignorance leads to liberation
+       Source     : Nyaya Sutra
+       Confidence : 90%
+  134. Liberation apavarga is eternal bliss
+       Source     : Nyaya Sutra
+       Confidence : 92%
+  135. Rebirth is caused by karma and desire
+       Source     : Nyaya Sutra
+       Confidence : 88%
+  136. Right knowledge leads to moksha
+       Source     : Nyaya Sutra
+       Confidence : 90%
+  137. Savyabhichara hetu is present in vipaksha
+       Source     : Nyaya Sutra
+       Confidence : 93%
+  138. Viruddha hetu proves the opposite
+       Source     : Nyaya Sutra
+       Confidence : 93%
+  139. Asiddha hetu has unproved probans
+       Source     : Nyaya Sutra
+       Confidence : 93%
+  140. Pramana is the means of valid cognition
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  141. Prama is true and certain knowledge produced by pramana
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 99%
+  142. Aprama is false or invalid cognition
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 97%
+  143. Pramata is the knower who uses pramana
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 95%
+  144. Prameya is the object known through pramana
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  145. Nyaya accepts four pramanas: pratyaksha anumana upamana shabda
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  146. Mimamsa accepts six pramanas including arthapatti and anupalabdhi
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 97%
+  147. Samkhya accepts only three pramanas: pratyaksha anumana shabda
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  148. Charvaka accepts only pratyaksha as valid pramana
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  149. Buddhism accepts pratyaksha and anumana as pramanas
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  150. Advaita Vedanta adds arthapatti anupalabdhi to the list
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 90%
+  151. Pramana must produce knowledge that was not known before
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 95%
+  152. Pramana must be non-erroneous to count as valid
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  153. Memory is not a pramana because it reproduces old knowledge
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  154. Doubt samsaya is not knowledge and not produced by pramana
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  155. Error bhrama arises from defect in pramana conditions
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 90%
+  156. Tarka hypothetical reasoning supports pramana but is not itself one
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  157. Valid knowledge is self-certifying according to Mimamsa
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 88%
+  158. Valid knowledge requires external validation according to Nyaya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  159. The four pramanas cover all possible sources of human knowledge
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 92%
+  160. Pratyaksha is knowledge arising from sense-object contact
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  161. Mind manas perceives pleasure pain desire etc
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  162. Manas is the internal sense organ in Nyaya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  163. Manas is atomic and only one person has one manas
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  164. Nirvikalpaka pratyaksha is bare non-conceptual perception
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 97%
+  165. Savikalpaka pratyaksha is qualified determinate perception
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 97%
+  166. In nirvikalpaka there is no name class or quality attached
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 93%
+  167. In savikalpaka we perceive this is a pot with brown colour
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 93%
+  168. Alaukika pratyaksha is extraordinary non-ordinary perception
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 92%
+  169. Samanyalakshana is perception of a universal through an instance
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  170. Jnanalakshana is past-perception revived through association
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  171. Yogaja pratyaksha is yogic perception of all things past and future
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 88%
+  172. Perception requires four conditions: sense organ object contact manas
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 95%
+  173. Defective sense organs produce illusory perception
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 92%
+  174. The rope-snake illusion arises from defective conditions
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 90%
+  175. Perceiving pot means contact of eye with colour of pot
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  176. Perceiving sound means ear-hole coming in contact with sound
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  177. Self is perceived by manas through introspection
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 88%
+  178. Pleasure and pain are directly perceived by the self
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  179. Anumana is knowledge through the mark linga
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  180. Anumana has three terms: paksha sadhya and hetu
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  181. Paksha is the subject about which we infer
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  182. Sadhya is the probandum what is to be proved
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  183. Hetu is the reason or probans the middle term
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  184. Vyapti is universal pervasion between hetu and sadhya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  185. Pakshadharmata is hetu being a property of paksha
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 97%
+  186. Sapaksha is a positive instance supporting vyapti
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 97%
+  187. Vipaksha is a negative instance that would falsify vyapti
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 97%
+  188. Anvaya vyapti is positive universal: wherever hetu there sadhya
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 97%
+  189. Vyatireka vyapti is negative: wherever no sadhya there no hetu
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 97%
+  190. Kevalanvayi hetu is confirmed only through positive instances
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  191. Kevala vyatireki hetu is proved only through negative instances
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  192. Anvayi vyatireki hetu uses both positive and negative instances
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  193. Pararthanumana is inference stated for others benefit
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 92%
+  194. Svartha anumana is inference for oneself
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 92%
+  195. Inference requires known vyapti to be epistemically valid
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 97%
+  196. Vyapti is ascertained by constant observation without exception
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 95%
+  197. Hetvabhasa is pseudo-reason or fallacious hetu
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  198. Savyabhichara is too wide a hetu found in vipaksha cases
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  199. Viruddha hetu proves the opposite of the thesis
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  200. Satpratipaksha hetu is counterbalanced by an opposing hetu
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  201. Asiddha hetu is unproved its existence in paksha is doubtful
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  202. Badhita hetu is contradicted by stronger direct evidence
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  203. Anaikanika hetu is not exclusively pervasive
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 92%
+  204. Kimsiddha asks whether the hetu is proved by perception or inference
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 88%
+  205. Shabda pramana is valid verbal testimony from reliable source
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  206. Aptavakya is statement of a trustworthy reliable person apta
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 97%
+  207. Apta is one who has direct knowledge speaks truthfully and clearly
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 97%
+  208. Veda is eternal and authorless apaurusheya in Mimamsa
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 90%
+  209. Veda is authored by God Ishvara in Nyaya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  210. Padajnana is knowledge of individual word meanings
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 92%
+  211. Vakyajnana is knowledge from combination of words in sentence
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 92%
+  212. Akanksha is the expectancy of words for each other
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  213. Yogyata is semantic compatibility between words
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  214. Asatti is proximity of words in utterance
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  215. Tatparya is the intended meaning of the speaker
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 88%
+  216. Human testimony can be wrong due to ignorance deceit or error
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  217. Vedic testimony is infallible because Veda has no human author
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 85%
+  218. Shruti is directly revealed Vedic knowledge
+       Source     : Upanishads
+       Confidence : 90%
+  219. Smriti is remembered traditional knowledge based on Vedic source
+       Source     : Upanishads
+       Confidence : 88%
+  220. Upamana is knowledge of relation between name and object by similarity
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  221. Classic upamana example: gavaya wild ox is like a cow
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  222. A person told gavaya is like cow goes to forest and sees it
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  223. Upamana produces knowledge this animal is called gavaya
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  224. Upamana requires prior knowledge of the standard of comparison
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 90%
+  225. Upamana cannot be reduced to anumana per Nyaya
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 88%
+  226. Mimamsa treats upamana as a separate distinct pramana
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 88%
+  227. Samkhya subsumes upamana under shabda
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 85%
+  228. Anupalabdhi is knowledge through non-perception of an object
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 97%
+  229. Absence is known when expected object is not perceived
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 95%
+  230. Anupalabdhi requires that conditions for perception are satisfied
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  231. If object is perceptible and not perceived it is absent
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 95%
+  232. Anupalabdhi is accepted as pramana by Mimamsa and Vedanta
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 90%
+  233. Nyaya subsumes absence knowledge under anumana
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 88%
+  234. Absence abhava is a padartha in Vaisheshika
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  235. Nyaya philosophy was founded by sage Gautama
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  236. Nyaya Sutra is the foundational text of Nyaya philosophy
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  237. Nyaya means correct reasoning or analytical method
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 95%
+  238. The Nyaya Sutra has five adhyayas and twelve ahnikas
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  239. Vatsyayana wrote the Nyaya Bhashya commentary on Nyaya Sutra
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 97%
+  240. Uddyotakara wrote Nyaya Varttika defending Nyaya against critics
+       Source     : Nyaya Varttika (Uddyotakara)
+       Confidence : 95%
+  241. Jayanta Bhatta wrote Nyayamanjari an encyclopaedic Nyaya work
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 95%
+  242. Gangesa Upadhyaya founded Navyanyaya the new Nyaya logic
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  243. The sixteen padarthas are the subject matter of Nyaya Sutra
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  244. First padartha is pramana valid means of knowledge
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  245. Second padartha is prameya object of valid knowledge
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  246. Third padartha is samsaya doubt
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  247. Fourth padartha is prayojana purpose or motive
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  248. Fifth padartha is drishtanta illustrative example
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  249. Sixth padartha is siddhanta established conclusion
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  250. Seventh padartha is avayava member of syllogism
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  251. Eighth padartha is tarka hypothetical reasoning
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  252. Ninth padartha is nirnaya definitive ascertainment
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  253. Tenth padartha is vada honest truth-seeking debate
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  254. Eleventh padartha is jalpa eristic debate aimed at winning
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  255. Twelfth padartha is vitanda destructive criticism only
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  256. Thirteenth padartha is hetvabhasa fallacious reason
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  257. Fourteenth padartha is chala verbal quibbling
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  258. Fifteenth padartha is jati futile objection
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  259. Sixteenth padartha is nigrahasthana point of defeat
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  260. Liberation apavarga follows from correct knowledge of padarthas
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  261. Samsaya arises when conflicting properties are perceived
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  262. Samsaya arises from common properties between two objects
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 92%
+  263. Is this tall thing a man or a post creates samsaya
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  264. Samsaya is not prama because it is not definitive
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 92%
+  265. Sarvantika siddhanta is accepted by all schools
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  266. Pratitantra siddhanta is accepted within one school only
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  267. Adhikarana siddhanta implies other conclusions by extension
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 88%
+  268. Abhyupagama siddhanta is hypothetically assumed for argument
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 88%
+  269. Pratijña is the proposition: the mountain has fire
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  270. Hetu is the reason: because it has smoke
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  271. Udaharana is the example: like a kitchen which has both
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  272. Upanaya is application: the mountain has smoke like the kitchen
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  273. Nigamana is conclusion: therefore the mountain has fire
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  274. All five avayavas must be present in public debate
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  275. For personal inference svartha only three members are needed
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 90%
+  276. Vada aims at truth using pramana tarka and siddhanta
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  277. Jalpa uses any means including chala and jati to win
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  278. Vitanda criticises without proposing any alternative thesis
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  279. Chala is three types: vakchala samanyachala and upacharachala
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  280. Jati is twenty four types of futile objection
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 88%
+  281. Nigrahasthana has twenty two grounds for defeat
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 88%
+  282. Twelve prameyas are the objects of valid knowledge in Nyaya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  283. Atman self is the first prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  284. Sharira body is the second prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  285. Indriya sense organs are the third prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  286. Artha sense objects are the fourth prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  287. Buddhi cognition is the fifth prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  288. Manas is the sixth prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  289. Pravritti activity is the seventh prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  290. Dosha defect or fault is the eighth premeya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  291. Pretyabhava rebirth is the ninth prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  292. Phala fruit or result is the tenth prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  293. Duhkha suffering is the eleventh prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  294. Apavarga liberation is the twelfth prameya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  295. Atman is the eternal conscious self in Nyaya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  296. Atman is all-pervading vibhu in Nyaya
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  297. Atman is the substratum of consciousness knowledge and desire
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 95%
+  298. Each person has a distinct individual atman
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  299. Atman is known through inference not direct perception
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  300. Consciousness is a quality of atman not its essence
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  301. Atman is different from body senses and mind
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  302. Atman is eternal unchanging and imperishable
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  303. Atman transmigrates carrying karmic impressions
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  304. The self is known by the mark of desire aversion and effort
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 88%
+  305. Sharira body is the seat of experience and action
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  306. Body is composed of five elements in different views
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  307. Yonija body is born from womb
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  308. Ayonija body is not born from womb like Vedic sages
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 85%
+  309. Body is the instrument through which atman experiences results
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  310. Five jnanendriyas are senses of knowledge
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  311. Five karmendriyas are organs of action
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 99%
+  312. Sense organs are made of specific elements
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  313. Eye is made of fire tejas element
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 88%
+  314. Ear is made of ether akasha element
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 88%
+  315. Nose is made of earth prithvi element
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 88%
+  316. Tongue is made of water jala element
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 88%
+  317. Skin tvak is made of air vayu element
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 88%
+  318. Duhkha suffering is of three kinds: adhyatmika adhibhautika adhidaivika
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  319. Adhyatmika suffering arises from within oneself body and mind
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  320. Adhibhautika suffering arises from other beings
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  321. Adhidaivika suffering arises from supernatural forces
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  322. All suffering is ultimately due to misidentification with non-self
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 88%
+  323. Apavarga is complete cessation of all suffering
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 97%
+  324. Apavarga is eternal once attained no return to suffering
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  325. Apavarga is different from svarga heaven which is temporary
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 92%
+  326. Apavarga is attained through correct knowledge and removal of doshas
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 92%
+  327. Raga desire and dvesha aversion are the primary doshas
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 92%
+  328. Moha delusion is the root dosha from which others spring
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 90%
+  329. Smoke without moisture is the correct form of hetu
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 93%
+  330. Moist smoke from wet fuel does not perfectly indicate fire
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 88%
+  331. The pot was non-existent before creation
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  332. The pot will become non-existent after destruction
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  333. Pragabhava is the absence of pot before it was made
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 92%
+  334. Dhvamsabhava is the absence of pot after destruction
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 92%
+  335. Atyantabhava is the absolute absence of pot in air
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 92%
+  336. Anyonyabhava is the mutual difference pot is not cloth
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 92%
+  337. The pot is perceived by the eye through its colour
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  338. The colour of the pot inheres in the pot as a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 92%
+  339. The pot is a whole which is different from its parts
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  340. Avayavin whole is different from avayava parts in Nyaya
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  341. The mountain is the subject paksha of the classical inference
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 99%
+  342. The mountain is not a kitchen but is similar to it regarding smoke
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 88%
+  343. Drishtanta example must be an undisputed case
+       Source     : Nyaya Bhashya (Vatsyayana)
+       Confidence : 93%
+  344. Sound shabda is a quality in Nyaya-Vaisheshika
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  345. Sound resides in ether akasha as its substratum
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  346. Whatever is produced is impermanent like a pot
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 95%
+  347. Mimamsa holds that sound shabda is eternal
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 90%
+  348. Nyaya refutes eternal sound through impermanence inference
+       Source     : Nyayamanjari (Jayanta Bhatta)
+       Confidence : 90%
+  349. Vaisheshika philosophy was founded by sage Kanada
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 99%
+  350. Vaisheshika Sutra is the foundational text
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 99%
+  351. Vaisheshika means the philosophy of vishesha particularity
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  352. Vaisheshika accepts six padarthas as categories of existence
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 99%
+  353. Seven padarthas if abhava absence is included
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 95%
+  354. Six padarthas are: dravya guna karma samanya vishesha samavaya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 99%
+  355. Dravya substance is the first padartha in Vaisheshika
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 99%
+  356. There are nine types of dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 99%
+  357. Prithvi earth is the first dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  358. Jala water is the second dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  359. Tejas fire is the third dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  360. Vayu air is the fourth dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  361. Akasha ether is the fifth dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  362. Kala time is the sixth dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  363. Dik space or direction is the seventh dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  364. Atman self is the eighth dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  365. Manas mind is the ninth dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  366. Earth has four qualities: smell taste colour and touch
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 95%
+  367. Water has three qualities: taste colour and touch
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 95%
+  368. Fire tejas has two qualities: colour and touch
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 95%
+  369. Air vayu has only touch quality
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 95%
+  370. Ether akasha has only sound quality
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 95%
+  371. Earth water fire air are atomic at ultimate level
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  372. Ether time space atman and manas are non-atomic eternal
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  373. Paramanu atom is the smallest indivisible particle of dravya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 95%
+  374. Two paramanu combine to form a dvyanuka dyad
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  375. Three dvyanuka combine to form a tryanuka triad
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  376. Tryanuka is the smallest perceptible material object
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  377. Akasha is one eternal all-pervading substance
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  378. Time kala is one eternal all-pervading substance
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  379. Dik space is one eternal all-pervading substance
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  380. Atman is all-pervading vibhu according to Vaisheshika
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  381. Guna quality is the second padartha in Vaisheshika
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 99%
+  382. Guna inheres in substance and depends on it
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  383. Guna has no further qualities of its own
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 95%
+  384. There are seventeen primary gunas in Vaisheshika
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 93%
+  385. Later Vaisheshika lists twenty four gunas
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 90%
+  386. Rupa colour is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  387. Rasa taste is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  388. Gandha smell is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  389. Sparsha touch is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  390. Shabda sound is a guna of akasha
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  391. Sankhya number is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  392. Parimana magnitude is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  393. Prithaktva separateness is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  394. Sanyoga conjunction is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  395. Vibhaga disjunction is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  396. Paratva remoteness is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  397. Aparatva nearness is a guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  398. Buddhi cognition is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  399. Sukha pleasure is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  400. Duhkha pain is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  401. Iccha desire is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  402. Dvesha aversion is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  403. Prayatna effort is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  404. Dharma merit is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  405. Adharma demerit is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  406. Samskara latent impression is a guna of atman
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  407. Karma action is the third padartha in Vaisheshika
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 99%
+  408. Karma causes conjunction and disjunction of substances
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 95%
+  409. Five kinds of karma: upward downward contractile expansive and locomotion
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  410. Utkshepana is upward motion
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  411. Avakshepana is downward motion
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  412. Akunchana is contraction
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  413. Prasarana is expansion
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  414. Gamana is locomotion
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  415. Karma inheres in substance only not in guna
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 92%
+  416. Karma is impermanent it ceases after causing motion
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 90%
+  417. Samanya universal is the third padartha: what makes class membership possible
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  418. Gotva cowness is the samanya of all individual cows
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 95%
+  419. Samanya is eternal and present in many individuals simultaneously
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  420. Para samanya is the highest universal: being or existence
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 92%
+  421. Apara samanya is lower universal like cowness horseness
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 92%
+  422. Vishesha ultimate particularity distinguishes atoms from each other
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  423. Vishesha is present only in eternal substances like atoms
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 92%
+  424. Samavaya is the inherence relation between parts and whole
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 97%
+  425. Samavaya is eternal and inseparable unlike sanyoga conjunction
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 95%
+  426. Colour inheres in pot through samavaya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  427. Part inheres in whole through samavaya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  428. Samanya inheres in individuals through samavaya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  429. Quality inheres in substance through samavaya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  430. Action inheres in substance through samavaya
+       Source     : Vaisheshika Sutra (Kanada)
+       Confidence : 93%
+  431. Abhava absence is a padartha in later Vaisheshika
+       Source     : Padartha Dharma Sangraha (Prashastapada)
+       Confidence : 95%
+  432. Pragabhava is antecedent absence before creation
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 95%
+  433. Pradhvamsabhava is posterior absence after destruction
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 95%
+  434. Atyantabhava is absolute absence which never exists anywhere
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 95%
+  435. Anyonyabhava is mutual absence pot is not cloth
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 95%
+  436. Abhava is known through anupalabdhi non-apprehension
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 93%
+  437. Samkhya is the oldest systematic philosophy of India
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 93%
+  438. Samkhya was founded by sage Kapila
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  439. Samkhya Karika by Ishvarakrishna is the primary text
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 97%
+  440. Samkhya means enumeration or reflection
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 90%
+  441. Samkhya is dualistic: two eternal realities are purusha and prakriti
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 99%
+  442. Purusha is pure consciousness without any activity
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 99%
+  443. Prakriti is primordial matter the root cause of universe
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 99%
+  444. Purusha is unchanging eternal and without qualities
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 97%
+  445. Prakriti has three gunas: sattva rajas and tamas
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 99%
+  446. Sattva is the guna of light clarity and happiness
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 97%
+  447. Rajas is the guna of activity passion and restlessness
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 97%
+  448. Tamas is the guna of inertia darkness and dullness
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 97%
+  449. Three gunas are always present but in different proportions
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  450. Evolution begins when purusha comes near prakriti
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 93%
+  451. Mahat buddhi cosmic intellect is the first evolute of prakriti
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 97%
+  452. Ahamkara ego sense is the second evolute from mahat
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 97%
+  453. From sattvic ahamkara manas and five jnanendriyas evolve
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 93%
+  454. From tamasic ahamkara five tanmatras subtle elements evolve
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 93%
+  455. From tanmatras five mahabhutas gross elements evolve
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 93%
+  456. Twenty five tattvas are the categories in Samkhya
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 97%
+  457. Purusha is the twenty fifth tattva and is never an evolute
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  458. Prakriti is the first tattva and is never evolved from anything
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  459. Samkhya does not accept a creator God Ishvara
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 93%
+  460. Liberation in Samkhya is discrimination viveka between purusha and prakriti
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  461. Kaivalya aloneness of purusha is liberation in Samkhya
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  462. Prakriti ceases to manifest for a liberated purusha
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 92%
+  463. Bandha bondage arises from false identification of purusha with prakriti
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 93%
+  464. Jiva individual self is purusha falsely identified with body-mind
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 90%
+  465. Suffering arises from this false identification
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 92%
+  466. Samkhya accepts three pramanas: pratyaksha anumana and shabda
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 95%
+  467. Samkhya defines pramana as that which makes prameya known
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 92%
+  468. Mimamsa was founded by sage Jaimini
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 97%
+  469. Mimamsa Sutra is the foundational text
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 97%
+  470. Mimamsa means inquiry or investigation into Vedic injunctions
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 95%
+  471. Mimamsa accepts six pramanas as valid
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 97%
+  472. The six pramanas in Mimamsa are: pratyaksha anumana shabda upamana arthapatti anupalabdhi
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 97%
+  473. Arthapatti is postulation or presumption as a pramana
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 95%
+  474. Arthapatti example: Devadatta is alive but not at home so he is outside
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 93%
+  475. Anupalabdhi is non-apprehension as a pramana in Mimamsa
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 93%
+  476. Mimamsa holds that valid knowledge is self-luminous svatah pramana
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 90%
+  477. Nyaya holds that validity must be externally confirmed paratah pramana
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  478. Veda is eternal and self-valid in Mimamsa
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 93%
+  479. Vedic injunctions vidhis are the primary subject of Mimamsa
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 95%
+  480. Agnihotra sacrifice must be performed for svarga says Veda
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 85%
+  481. Dharma is knowable only through Vedic injunctions
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 88%
+  482. Shruti arthavada and vidhi are three parts of Vedic sentence
+       Source     : Mimamsa Sutra (Jaimini)
+       Confidence : 88%
+  483. Vedanta means end of the Vedas or Upanishads
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 95%
+  484. Brahma Sutra by Badarayana is the foundational text of Vedanta
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 97%
+  485. Brahman is the ultimate reality in Vedanta
+       Source     : Upanishads
+       Confidence : 99%
+  486. Brahman is sat chit ananda: existence consciousness bliss
+       Source     : Upanishads
+       Confidence : 97%
+  487. Atman is identical to Brahman in Advaita Vedanta
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 93%
+  488. Tat tvam asi: that thou art is the mahavakya
+       Source     : Upanishads
+       Confidence : 99%
+  489. Aham Brahmasmi: I am Brahman is a mahavakya
+       Source     : Upanishads
+       Confidence : 99%
+  490. Prajnanam Brahma: consciousness is Brahman
+       Source     : Upanishads
+       Confidence : 97%
+  491. Ayam Atma Brahma: this self is Brahman
+       Source     : Upanishads
+       Confidence : 97%
+  492. Maya is the cosmic illusion that causes perception of multiplicity
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 90%
+  493. Avidya ignorance is the individual form of maya
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 90%
+  494. Vivartavada holds that world is apparent transformation of Brahman
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 88%
+  495. Liberation moksha in Vedanta is realisation of identity with Brahman
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 92%
+  496. Jnana knowledge of Brahman is the direct means to liberation
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 90%
+  497. Brahman is nirguna without qualities in Advaita
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 90%
+  498. Brahman is saguna with qualities in Vishishtadvaita
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 88%
+  499. Ramanuja founded Vishishtadvaita qualified non-dualism
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 90%
+  500. Madhva founded Dvaita Vedanta pure dualism
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 90%
+  501. Shravanam manana and nididhyasana are three stages of Vedantic practice
+       Source     : Upanishads
+       Confidence : 88%
+  502. Adhyasa superimposition is the root of all error in Advaita
+       Source     : Brahma Sutra (Badarayana)
+       Confidence : 88%
+  503. Yoga Sutra was composed by Patanjali
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 97%
+  504. Yoga means union or cessation of mental modifications
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 97%
+  505. Yogash chitta vritti nirodhah: yoga is cessation of mental fluctuations
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 99%
+  506. Five vrittis are pramana viparyaya vikalpa nidra smriti
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 97%
+  507. Pramana vritti arises from valid knowledge sources
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 95%
+  508. Viparyaya is false cognition
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 95%
+  509. Vikalpa is verbal cognition without real object
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 93%
+  510. Nidra is the vritti based on absence of object in deep sleep
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 93%
+  511. Smriti memory vritti does not produce fresh knowledge
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 93%
+  512. Samadhi produces direct perception of the object as it is
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 90%
+  513. Savitarka samadhi involves deliberation about gross objects
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 88%
+  514. Nirvitarka samadhi is without deliberation and is clearer
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 88%
+  515. Ashtanga yoga has eight limbs: yama niyama asana pranayama pratyahara dharana dhyana samadhi
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 95%
+  516. Pratyahara is withdrawal of senses from objects
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 92%
+  517. Dharana is concentration on a single object
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 92%
+  518. Dhyana is uninterrupted meditation
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 92%
+  519. Samadhi is complete absorption in the object of meditation
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 92%
+  520. Kaivalya is liberation in Yoga as in Samkhya
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 90%
+  521. Ishvara is a special purusha untouched by afflictions in Yoga
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 88%
+  522. Om pranava is the symbol of Ishvara
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 90%
+  523. All men are mortal is a universal proposition
+       Source     : Aristotle
+       Confidence : 99%
+  524. Socrates is a man is a particular proposition
+       Source     : History
+       Confidence : 99%
+  525. Modus ponens: if P then Q and P is true therefore Q is true
+       Source     : Logic
+       Confidence : 99%
+  526. Modus tollens: if P then Q and Q is false therefore P is false
+       Source     : Logic
+       Confidence : 99%
+  527. Hypothetical syllogism: if P then Q if Q then R therefore if P then R
+       Source     : Logic
+       Confidence : 97%
+  528. Contradiction: a statement cannot be both true and false
+       Source     : Logic
+       Confidence : 99%
+  529. Law of excluded middle: every statement is either true or false
+       Source     : Logic
+       Confidence : 99%
+  530. Law of identity: every thing is identical to itself
+       Source     : Logic
+       Confidence : 99%
+  531. A valid argument cannot have true premises and a false conclusion
+       Source     : Logic
+       Confidence : 99%
+  532. An inductive argument goes from particular to general
+       Source     : Logic
+       Confidence : 97%
+  533. A deductive argument goes from general to particular
+       Source     : Logic
+       Confidence : 97%
+  534. Abductive reasoning infers the best explanation
+       Source     : Logic
+       Confidence : 93%
+  535. Correlation does not imply causation
+       Source     : Epistemology
+       Confidence : 95%
+  536. A priori knowledge is independent of experience
+       Source     : Epistemology
+       Confidence : 93%
+  537. A posteriori knowledge depends on experience
+       Source     : Epistemology
+       Confidence : 93%
+  538. Empirical knowledge is derived from observation
+       Source     : Epistemology
+       Confidence : 95%
+  539. Rational knowledge is derived from reason alone
+       Source     : Epistemology
+       Confidence : 93%
+  540. Justified true belief is the classical definition of knowledge
+       Source     : Epistemology
+       Confidence : 93%
+  541. Gettier problem challenges justified true belief as knowledge
+       Source     : Epistemology
+       Confidence : 88%
+  542. Epistemic justification makes a belief more than mere opinion
+       Source     : Epistemology
+       Confidence : 92%
+  543. Coherentism holds that beliefs are justified by coherence with others
+       Source     : Epistemology
+       Confidence : 88%
+  544. Foundationalism holds that some beliefs are basic and need no justification
+       Source     : Epistemology
+       Confidence : 88%
+  545. Reliabilism holds that knowledge is produced by reliable processes
+       Source     : Epistemology
+       Confidence : 88%
+  546. Falsifiability is a criterion for scientific claims per Popper
+       Source     : Epistemology
+       Confidence : 88%
+  547. Occams razor: simpler explanations are preferred
+       Source     : Epistemology
+       Confidence : 90%
+  548. Causal theory of perception: perception is caused by the object
+       Source     : Epistemology
+       Confidence : 90%
+  549. Direct realism holds that we perceive objects as they are
+       Source     : Epistemology
+       Confidence : 88%
+  550. Representationalism holds that we perceive mental images of objects
+       Source     : Epistemology
+       Confidence : 88%
+  551. Idealism holds that reality is fundamentally mental
+       Source     : Epistemology
+       Confidence : 85%
+  552. Charaka Samhita uses pramana theory for medical knowledge
+       Source     : Charaka Samhita
+       Confidence : 90%
+  553. Aptopadesha reliable testimony is the primary pramana in Ayurveda
+       Source     : Charaka Samhita
+       Confidence : 90%
+  554. Pratyaksha perception guides direct clinical observation
+       Source     : Charaka Samhita
+       Confidence : 92%
+  555. Anumana inference guides diagnosis from symptoms
+       Source     : Charaka Samhita
+       Confidence : 92%
+  556. Body has three doshas: vata pitta kapha
+       Source     : Charaka Samhita
+       Confidence : 95%
+  557. Vata governs movement and nervous functions
+       Source     : Charaka Samhita
+       Confidence : 93%
+  558. Pitta governs transformation and metabolic functions
+       Source     : Charaka Samhita
+       Confidence : 93%
+  559. Kapha governs structure and immune functions
+       Source     : Charaka Samhita
+       Confidence : 93%
+  560. A physician's knowledge must be based on pramana not mere tradition
+       Source     : Charaka Samhita
+       Confidence : 88%
+  561. Clinical observation pratyaksha must be combined with inference
+       Source     : Charaka Samhita
+       Confidence : 88%
+  562. Guru says the path to liberation requires self-knowledge
+       Source     : Guru testimony
+       Confidence : 88%
+  563. The scripture says ahimsa non-violence is the highest duty
+       Source     : Upanishads
+       Confidence : 90%
+  564. Science confirms that matter and energy are interchangeable
+       Source     : Scientific consensus
+       Confidence : 93%
+  565. History records that Ashoka promoted Buddhism
+       Source     : Historical record
+       Confidence : 93%
+  566. Vedic texts record the method of performing Agnihotra
+       Source     : Upanishads
+       Confidence : 88%
+  567. Dharma is the righteous path of action
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 95%
+  568. Adharma is unrighteous action leading to suffering
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  569. Karma is the law of cause and effect in action
+       Source     : Bhagavad Gita
+       Confidence : 97%
+  570. Good actions produce good results in this life or next
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  571. Bad actions produce suffering in this life or next
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 90%
+  572. Ahimsa non-violence is the foundation of ethics
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 95%
+  573. Satya truthfulness is a fundamental ethical virtue
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 95%
+  574. Asteya non-stealing is a fundamental ethical virtue
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 93%
+  575. Brahmacharya celibacy or right use of energy is a virtue
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 90%
+  576. Aparigraha non-possessiveness is a virtue
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 90%
+  577. Saucha purity of body and mind is a virtue
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 90%
+  578. Santosha contentment leads to happiness
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 90%
+  579. Tapas austerity purifies body and mind
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 88%
+  580. Svadhyaya self-study leads to knowledge of self
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 88%
+  581. Ishvara pranidhana surrender to God is the highest virtue
+       Source     : Yoga Sutra (Patanjali)
+       Confidence : 88%
+  582. The Bhagavad Gita teaches nishkama karma action without desire
+       Source     : Bhagavad Gita
+       Confidence : 93%
+  583. Nishkama karma does not produce binding karmic impressions
+       Source     : Bhagavad Gita
+       Confidence : 90%
+  584. Jnana yoga is the path of knowledge to liberation
+       Source     : Bhagavad Gita
+       Confidence : 90%
+  585. Bhakti yoga is the path of devotion to liberation
+       Source     : Bhagavad Gita
+       Confidence : 90%
+  586. Karma yoga is the path of action to liberation
+       Source     : Bhagavad Gita
+       Confidence : 90%
+  587. not All knowledge is perceptual
+       Source     : Nyaya Sutra (Gautama)
+       Confidence : 93%
+  588. not Charvaka accepts inference as pramana
+       Source     : Tarkasangraha (Annambhatta)
+       Confidence : 90%
+  589. not Samkhya accepts Ishvara
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 93%
+
+─────────────────────────────────────────────────────────────────
+[UPAMANA (Comparison / Analogy)]  —  5 facts
+─────────────────────────────────────────────────────────────────
+    1. The brain is like a computer processing information
+       Source     : Upamana comparison
+       Confidence : 75%
+    2. Society is like a body with each part having a function
+       Source     : Upamana comparison
+       Confidence : 75%
+    3. Mind is like a mirror reflecting objects around it
+       Source     : Upamana comparison
+       Confidence : 78%
+    4. Life is like a river flowing towards the ocean of liberation
+       Source     : Upamana comparison
+       Confidence : 75%
+    5. Karma is like seeds that bear fruit in due time
+       Source     : Upamana comparison
+       Confidence : 80%
+
+─────────────────────────────────────────────────────────────────
+[ANUPALABDHI (Non-Apprehension / Absence)]  —  14 facts
+─────────────────────────────────────────────────────────────────
+    1. Absence of pot means pot is destroyed or never existed
+       Source     : Tarkasaṃgraha (Annambhaṭṭa)
+       Confidence : 92%
+    2. Absence of fire means no smoke
+       Source     : Nyāya Sūtra (Gautama)
+       Confidence : 90%
+    3. There is no pot in this room
+       Source     : Non-apprehension
+       Confidence : 90%
+    4. Absence of pot on the floor
+       Source     : Non-apprehension
+       Confidence : 92%
+    5. There is no pot on the table is known through anupalabdhi
+       Source     : Direct observation
+       Confidence : 95%
+    6. The lake has no smoke therefore the lake has no fire
+       Source     : Vyatireka
+       Confidence : 93%
+    7. Absence of darkness in a lit room is known by anupalabdhi
+       Source     : Direct observation
+       Confidence : 92%
+    8. No sound in a quiet room is known through anupalabdhi
+       Source     : Direct observation
+       Confidence : 90%
+    9. Absence of pain is known when pain is not perceived
+       Source     : Direct observation
+       Confidence : 92%
+   10. Absence of error confirms correctness of knowledge
+       Source     : Epistemology
+       Confidence : 85%
+   11. No contradicting evidence confirms a thesis tentatively
+       Source     : Logic
+       Confidence : 85%
+   12. Absence of Ishvara in Samkhya system
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 90%
+   13. Absence of consciousness in prakriti
+       Source     : Samkhya Karika (Ishvarakrishna)
+       Confidence : 92%
+   14. not Dragons exist
+       Source     : Non-apprehension
+       Confidence : 95%
+
+=================================================================
+INFERENCE RULES (Vyapti)  —  141 rules
+=================================================================
+
+    1. IF   : Smoke
+        THEN : Fire present
+        Vyapti: 0.90
+
+    2. IF   : All men are mortal; Socrates is a man
+        THEN : Socrates is mortal
+        Vyapti: 0.90
+
+    3. IF   : Smoke is present on the mountain
+        THEN : Fire is present on the mountain
+        Vyapti: 0.95
+
+    4. IF   : Smoke
+        THEN : Fire present
+        Vyapti: 0.95
+
+    5. IF   : Fire is present
+        THEN : Heat is present
+        Vyapti: 0.99
+
+    6. IF   : Fire is present
+        THEN : Smoke may be present
+        Vyapti: 0.80
+
+    7. IF   : Object is made of parts
+        THEN : Object is impermanent
+        Vyapti: 0.90
+
+    8. IF   : All men are mortal
+        THEN : Socrates is mortal
+        Vyapti: 0.90
+
+    9. IF   : Socrates is a man
+        THEN : Socrates is mortal
+        Vyapti: 0.90
+
+   10. IF   : There is smoke without moisture
+        THEN : There is fire
+        Vyapti: 0.95
+
+   11. IF   : Sound is produced by effort
+        THEN : Sound is impermanent
+        Vyapti: 0.90
+
+   12. IF   : Sound is impermanent
+        THEN : Sound is not eternal
+        Vyapti: 0.99
+
+   13. IF   : The pot exists
+        THEN : The pot was created
+        Vyapti: 0.90
+
+   14. IF   : The pot was created
+        THEN : The pot will be destroyed
+        Vyapti: 0.90
+
+   15. IF   : Direct perception confirms a claim
+        THEN : Claim has pratyaksha pramana
+        Vyapti: 0.99
+
+   16. IF   : Claim has pratyaksha pramana
+        THEN : Claim is epistemically justified
+        Vyapti: 0.95
+
+   17. IF   : Vyapti is established
+        THEN : Anumana inference is valid
+        Vyapti: 0.95
+
+   18. IF   : Anumana inference is valid
+        THEN : Conclusion is epistemically justified
+        Vyapti: 0.88
+
+   19. IF   : Testimony comes from reliable source
+        THEN : Shabda pramana is valid
+        Vyapti: 0.90
+
+   20. IF   : Shabda pramana is valid
+        THEN : Claim is epistemically justified
+        Vyapti: 0.85
+
+   21. IF   : No entity is perceived in a location
+        THEN : Entity is absent from that location
+        Vyapti: 0.90
+
+   22. IF   : Entity is absent
+        THEN : Anupalabdhi pramana confirms absence
+        Vyapti: 0.90
+
+   23. IF   : Correct knowledge of padarthas is obtained
+        THEN : Liberation from suffering follows
+        Vyapti: 0.85
+
+   24. IF   : Dosha defect causes pravritti activity
+        THEN : Pravritti leads to rebirth
+        Vyapti: 0.88
+
+   25. IF   : Rebirth occurs
+        THEN : Suffering duhkha continues
+        Vyapti: 0.88
+
+   26. IF   : Suffering duhkha continues
+        THEN : Apavarga liberation is the goal
+        Vyapti: 0.90
+
+   27. IF   : Atman is different from body
+        THEN : Atman survives death of body
+        Vyapti: 0.88
+
+   28. IF   : Manas is atomic
+        THEN : Only one cognition at a time
+        Vyapti: 0.90
+
+   29. IF   : Two atoms combine
+        THEN : A dyad dvyanuka is formed
+        Vyapti: 0.95
+
+   30. IF   : Three dyads combine
+        THEN : A triad tryanuka is formed
+        Vyapti: 0.95
+
+   31. IF   : Substance has qualities
+        THEN : Qualities inhere in substance
+        Vyapti: 0.99
+
+   32. IF   : Action inheres in substance
+        THEN : Action causes conjunction or disjunction
+        Vyapti: 0.90
+
+   33. IF   : Samanya exists
+        THEN : Class membership is possible
+        Vyapti: 0.95
+
+   34. IF   : Samavaya relation exists
+        THEN : Whole and parts are inseparably related
+        Vyapti: 0.95
+
+   35. IF   : Purusha comes near prakriti
+        THEN : Creation process begins
+        Vyapti: 0.88
+
+   36. IF   : Sattva increases in mind
+        THEN : Clarity and knowledge increase
+        Vyapti: 0.90
+
+   37. IF   : Rajas dominates
+        THEN : Activity and desire dominate
+        Vyapti: 0.90
+
+   38. IF   : Tamas dominates
+        THEN : Inertia and ignorance dominate
+        Vyapti: 0.90
+
+   39. IF   : Discrimination viveka is achieved
+        THEN : Liberation kaivalya follows in Samkhya
+        Vyapti: 0.88
+
+   40. IF   : Mountain has smoke
+        THEN : Mountain has fire
+        Vyapti: 0.95
+
+   41. IF   : Sound is produced by effort
+        THEN : Sound is impermanent
+        Vyapti: 0.92
+
+   42. IF   : Pot is made of parts
+        THEN : Pot is impermanent
+        Vyapti: 0.90
+
+   43. IF   : Atman is distinct from the body
+        THEN : Atman survives death of body
+        Vyapti: 0.88
+
+   44. IF   : Correct knowledge removes ignorance
+        THEN : Liberation follows
+        Vyapti: 0.88
+
+   45. IF   : Karma exists
+        THEN : Rebirth occurs
+        Vyapti: 0.88
+
+   46. IF   : Rebirth occurs
+        THEN : Suffering duhkha continues
+        Vyapti: 0.88
+
+   47. IF   : Suffering duhkha continues
+        THEN : Liberation is the goal
+        Vyapti: 0.90
+
+   48. IF   : Fire is a dravya substance
+        THEN : Fire has qualities like heat
+        Vyapti: 0.90
+
+   49. IF   : Smoke is present
+        THEN : Fire is present
+        Vyapti: 0.97
+
+   50. IF   : Smoke is present on the mountain
+        THEN : Fire is present on the mountain
+        Vyapti: 0.95
+
+   51. IF   : Fire is present
+        THEN : Heat is present
+        Vyapti: 0.99
+
+   52. IF   : Fire is present
+        THEN : Light is present
+        Vyapti: 0.97
+
+   53. IF   : Fire is present
+        THEN : Ash will be produced
+        Vyapti: 0.90
+
+   54. IF   : Heat is present
+        THEN : Temperature is elevated
+        Vyapti: 0.97
+
+   55. IF   : No smoke is present
+        THEN : Fire is likely absent
+        Vyapti: 0.85
+
+   56. IF   : Object is made of parts
+        THEN : Object is composite
+        Vyapti: 0.99
+
+   57. IF   : Object is composite
+        THEN : Object is impermanent
+        Vyapti: 0.95
+
+   58. IF   : Object is impermanent
+        THEN : Object will be destroyed
+        Vyapti: 0.93
+
+   59. IF   : Object was created
+        THEN : Object is impermanent
+        Vyapti: 0.92
+
+   60. IF   : Pot is made of parts
+        THEN : Pot is impermanent
+        Vyapti: 0.95
+
+   61. IF   : Pot is impermanent
+        THEN : Pot will be destroyed eventually
+        Vyapti: 0.92
+
+   62. IF   : Sound is produced by effort
+        THEN : Sound is impermanent
+        Vyapti: 0.95
+
+   63. IF   : Sound is impermanent
+        THEN : Sound is not eternal
+        Vyapti: 0.99
+
+   64. IF   : Sound is produced
+        THEN : Sound had a prior non-existence
+        Vyapti: 0.93
+
+   65. IF   : Whatever is produced
+        THEN : It is impermanent
+        Vyapti: 0.95
+
+   66. IF   : Mountain has smoke
+        THEN : Mountain has fire
+        Vyapti: 0.95
+
+   67. IF   : Mountain has fire
+        THEN : Mountain has heat
+        Vyapti: 0.97
+
+   68. IF   : Direct perception confirms claim
+        THEN : Claim has pratyaksha support
+        Vyapti: 0.99
+
+   69. IF   : Claim has pratyaksha support
+        THEN : Claim is epistemically strong
+        Vyapti: 0.95
+
+   70. IF   : Vyapti is established between hetu and sadhya
+        THEN : Anumana inference is valid
+        Vyapti: 0.97
+
+   71. IF   : Anumana inference is valid
+        THEN : Conclusion is epistemically justified
+        Vyapti: 0.90
+
+   72. IF   : Testimony comes from reliable apta source
+        THEN : Shabda pramana is valid
+        Vyapti: 0.92
+
+   73. IF   : Shabda pramana is valid
+        THEN : Claim has testimonial support
+        Vyapti: 0.88
+
+   74. IF   : No contradicting evidence exists
+        THEN : Claim is tentatively valid
+        Vyapti: 0.80
+
+   75. IF   : Contradicting evidence exists
+        THEN : Claim status is suspended
+        Vyapti: 0.90
+
+   76. IF   : Correct knowledge of sixteen padarthas
+        THEN : Liberation apavarga follows
+        Vyapti: 0.88
+
+   77. IF   : Ignorance of true nature
+        THEN : Suffering duhkha continues
+        Vyapti: 0.90
+
+   78. IF   : Dosha like raga and dvesha exist
+        THEN : Activity pravritti occurs
+        Vyapti: 0.90
+
+   79. IF   : Activity pravritti occurs
+        THEN : Karma is accumulated
+        Vyapti: 0.88
+
+   80. IF   : Karma is accumulated
+        THEN : Rebirth pretyabhava occurs
+        Vyapti: 0.88
+
+   81. IF   : Rebirth occurs
+        THEN : Suffering continues
+        Vyapti: 0.90
+
+   82. IF   : Suffering continues
+        THEN : Liberation is the goal
+        Vyapti: 0.92
+
+   83. IF   : Correct knowledge removes ignorance
+        THEN : Doshas are eliminated
+        Vyapti: 0.88
+
+   84. IF   : Doshas are eliminated
+        THEN : Activity ceases
+        Vyapti: 0.85
+
+   85. IF   : Activity ceases
+        THEN : Karma is exhausted
+        Vyapti: 0.85
+
+   86. IF   : Karma is exhausted
+        THEN : Rebirth stops
+        Vyapti: 0.85
+
+   87. IF   : Rebirth stops
+        THEN : Liberation apavarga is attained
+        Vyapti: 0.88
+
+   88. IF   : Atman is distinct from body
+        THEN : Atman survives death of body
+        Vyapti: 0.88
+
+   89. IF   : Atman survives death
+        THEN : Rebirth is possible
+        Vyapti: 0.88
+
+   90. IF   : Atman is eternal
+        THEN : Atman is not destroyed at death
+        Vyapti: 0.92
+
+   91. IF   : Atman is all-pervading
+        THEN : Atman is not limited by body
+        Vyapti: 0.88
+
+   92. IF   : Two paramanu atoms combine
+        THEN : Dvyanuka dyad is formed
+        Vyapti: 0.97
+
+   93. IF   : Three dvyanuka combine
+        THEN : Tryanuka triad is formed
+        Vyapti: 0.97
+
+   94. IF   : Tryanuka is formed
+        THEN : Perceptible matter exists
+        Vyapti: 0.93
+
+   95. IF   : Substance has qualities
+        THEN : Qualities inhere in substance
+        Vyapti: 0.99
+
+   96. IF   : Action inheres in substance
+        THEN : Conjunction or disjunction results
+        Vyapti: 0.93
+
+   97. IF   : Samanya exists in individual
+        THEN : Class membership is established
+        Vyapti: 0.97
+
+   98. IF   : Samavaya relation holds
+        THEN : Whole and parts are inseparable
+        Vyapti: 0.97
+
+   99. IF   : Object has colour
+        THEN : Object is perceptible by eye
+        Vyapti: 0.97
+
+  100. IF   : Object has sound
+        THEN : Object is perceptible by ear
+        Vyapti: 0.97
+
+  101. IF   : Earth dravya is present
+        THEN : Smell gandha quality is present
+        Vyapti: 0.93
+
+  102. IF   : Water dravya is present
+        THEN : Fluidity quality is present
+        Vyapti: 0.93
+
+  103. IF   : Fire dravya is present
+        THEN : Heat and light are present
+        Vyapti: 0.97
+
+  104. IF   : Purusha comes near prakriti
+        THEN : Creation process begins
+        Vyapti: 0.88
+
+  105. IF   : Prakriti evolves
+        THEN : Mahat cosmic intellect appears
+        Vyapti: 0.90
+
+  106. IF   : Mahat evolves
+        THEN : Ahamkara ego evolves
+        Vyapti: 0.90
+
+  107. IF   : Ahamkara evolves
+        THEN : Mind and senses evolve
+        Vyapti: 0.88
+
+  108. IF   : Sattva guna dominates
+        THEN : Clarity and wisdom increase
+        Vyapti: 0.92
+
+  109. IF   : Rajas guna dominates
+        THEN : Activity and desire increase
+        Vyapti: 0.92
+
+  110. IF   : Tamas guna dominates
+        THEN : Inertia and ignorance increase
+        Vyapti: 0.92
+
+  111. IF   : Viveka discrimination is achieved
+        THEN : Liberation kaivalya results
+        Vyapti: 0.88
+
+  112. IF   : False identification with prakriti
+        THEN : Bondage and suffering result
+        Vyapti: 0.90
+
+  113. IF   : Avidya ignorance exists
+        THEN : Maya manifests multiplicity
+        Vyapti: 0.88
+
+  114. IF   : Jnana knowledge of Brahman arises
+        THEN : Avidya is destroyed
+        Vyapti: 0.88
+
+  115. IF   : Avidya is destroyed
+        THEN : Moksha liberation follows
+        Vyapti: 0.88
+
+  116. IF   : Atman is identical to Brahman
+        THEN : No real bondage exists
+        Vyapti: 0.85
+
+  117. IF   : Brahman is existence consciousness bliss
+        THEN : Brahman is the ultimate truth
+        Vyapti: 0.92
+
+  118. IF   : Chitta vritti is controlled
+        THEN : Perception becomes clearer
+        Vyapti: 0.90
+
+  119. IF   : Samadhi is attained
+        THEN : Direct knowledge of object arises
+        Vyapti: 0.90
+
+  120. IF   : Pratyahara is practised
+        THEN : Senses withdraw from objects
+        Vyapti: 0.90
+
+  121. IF   : Dharana is established
+        THEN : Dhyana meditation follows
+        Vyapti: 0.90
+
+  122. IF   : Dhyana is sustained
+        THEN : Samadhi absorption follows
+        Vyapti: 0.88
+
+  123. IF   : Ashtanga yoga is practised
+        THEN : Kaivalya liberation is attained
+        Vyapti: 0.85
+
+  124. IF   : Good karma is accumulated
+        THEN : Happiness phala results
+        Vyapti: 0.88
+
+  125. IF   : Bad karma is accumulated
+        THEN : Suffering phala results
+        Vyapti: 0.88
+
+  126. IF   : Nishkama karma is performed
+        THEN : No binding karma is created
+        Vyapti: 0.88
+
+  127. IF   : Non-attachment is practised
+        THEN : Suffering diminishes
+        Vyapti: 0.85
+
+  128. IF   : Ahimsa is practised
+        THEN : Positive karma accumulates
+        Vyapti: 0.88
+
+  129. IF   : Truthfulness is maintained
+        THEN : Trust and dharma are upheld
+        Vyapti: 0.88
+
+  130. IF   : Dharma is followed
+        THEN : Svarga and eventually moksha follow
+        Vyapti: 0.85
+
+  131. IF   : Premises are true and argument is valid
+        THEN : Conclusion must be true
+        Vyapti: 0.99
+
+  132. IF   : Argument is valid
+        THEN : Form of reasoning is correct
+        Vyapti: 0.99
+
+  133. IF   : Statement is falsifiable
+        THEN : Statement is scientific claim
+        Vyapti: 0.88
+
+  134. IF   : No counterexample exists
+        THEN : Universal claim is supported
+        Vyapti: 0.85
+
+  135. IF   : Evidence is consistent
+        THEN : Hypothesis is not yet refuted
+        Vyapti: 0.82
+
+  136. IF   : Multiple independent confirmations exist
+        THEN : Claim confidence increases
+        Vyapti: 0.90
+
+  137. IF   : Expert consensus agrees
+        THEN : Claim has strong testimonial support
+        Vyapti: 0.88
+
+  138. IF   : Cause is present
+        THEN : Effect follows necessarily
+        Vyapti: 0.90
+
+  139. IF   : Effect is present
+        THEN : Some cause must have existed
+        Vyapti: 0.92
+
+  140. IF   : Necessary condition is absent
+        THEN : Effect cannot occur
+        Vyapti: 0.93
+
+  141. IF   : Sufficient condition is present
+        THEN : Effect must occur
+        Vyapti: 0.90
+
+=================================================================
+END OF REPORT
+=================================================================

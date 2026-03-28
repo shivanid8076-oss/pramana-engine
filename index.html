@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nyāya · Pramāṇa Engine</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0c0a;--bg2:#131210;--bg3:#1a1815;--gold:#c9a84c;--gold2:#e8c97a;--amber:#d48b3a;--cream:#f0e8d8;--muted:#7a7060;--border:#2a2620;--border2:#3a3428;--valid:#4a8c4a;--suspend:#8c7a2a;--invalid:#8c3a2a;--serif:'Cormorant Garamond',Georgia,serif;--display:'Cinzel',serif;--mono:'JetBrains Mono',monospace}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--cream);font-family:var(--serif);display:grid;grid-template-rows:auto 1fr;height:100vh}
+body::after{content:'';position:fixed;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),var(--amber),var(--gold),transparent);z-index:100}
+header{padding:1.2rem 2rem .8rem;border-bottom:1px solid var(--border2);display:flex;align-items:center;gap:2rem;background:linear-gradient(180deg,#1a1712 0%,var(--bg) 100%)}
+.logo{font-family:var(--display);font-size:1.35rem;font-weight:600;letter-spacing:.15em;color:var(--gold2);text-shadow:0 0 30px rgba(201,168,76,.3)}
+.logo-sub{font-family:var(--serif);font-size:.78rem;font-style:italic;color:var(--muted);margin-top:.1rem}
+.divv{width:1px;height:36px;background:var(--border2)}
+.kb-status{display:flex;gap:1.5rem}
+.kb-item{display:flex;flex-direction:column;align-items:center}
+.kb-num{font-family:var(--mono);font-size:1rem;color:var(--gold)}
+.kb-lbl{font-size:.62rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.llm-badge{margin-left:auto;display:flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.68rem;color:var(--muted)}
+.llm-dot{width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.llm-dot.on{background:var(--valid);box-shadow:0 0 8px var(--valid);animation:br 2s ease-in-out infinite}
+@keyframes br{0%,100%{opacity:1}50%{opacity:.5}}
+.workspace{display:grid;grid-template-columns:300px 1fr;height:100%;overflow:hidden}
+.sidebar{border-right:1px solid var(--border2);display:flex;flex-direction:column;background:var(--bg2);overflow-y:auto}
+.sidebar::-webkit-scrollbar{width:6px}
+.sidebar::-webkit-scrollbar-track{background:rgba(0,0,0,.1)}
+.sidebar::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+.sidebar::-webkit-scrollbar-thumb:hover{background:var(--gold)}
+.sb-sec{padding:1rem 1.2rem;border-bottom:1px solid var(--border)}
+.sb-ttl{font-family:var(--display);font-size:.6rem;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;margin-bottom:.75rem;display:flex;align-items:center;gap:.5rem}
+.sb-ttl::after{content:'';flex:1;height:1px;background:var(--border)}
+.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.mode-btn{padding:.6rem .5rem;border:1px solid var(--border2);border-radius:4px;background:var(--bg3);color:var(--muted);font-family:var(--serif);font-size:.88rem;cursor:pointer;transition:all .2s;text-align:center;display:flex;flex-direction:column;align-items:center;gap:.2rem}
+.mode-btn .mi{font-size:1rem}
+.mode-btn:hover{border-color:var(--gold);color:var(--gold2)}
+.mode-btn.active{border-color:var(--gold);background:rgba(201,168,76,.08);color:var(--gold2)}
+.q-input{width:100%;background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--cream);font-family:var(--serif);font-size:.95rem;padding:.7rem .8rem;outline:none;resize:none;min-height:80px;line-height:1.6;transition:border-color .2s}
+.q-input:focus{border-color:var(--gold)}
+.q-input::placeholder{color:var(--muted);font-style:italic}
+.sub-btn{width:100%;padding:.6rem;background:linear-gradient(135deg,#8b6a1a,var(--gold));border:none;border-radius:4px;color:var(--bg);font-family:var(--display);font-size:.75rem;letter-spacing:.15em;cursor:pointer;transition:opacity .2s}
+.sub-btn:hover{opacity:.85}
+.sub-btn:disabled{opacity:.3;cursor:not-allowed}
+.btn-grid{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-top:.5rem}
+.sec-btn{width:100%;padding:.6rem;background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--muted);font-family:var(--display);font-size:.7rem;letter-spacing:.1em;cursor:pointer;transition:all .2s}
+.sec-btn:hover{border-color:var(--invalid);color:#c46d55}
+.f-input{background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--cream);font-family:var(--serif);font-size:.85rem;padding:.4rem .65rem;outline:none;transition:border-color .15s;width:100%}
+.f-input:focus{border-color:var(--gold)}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.fact-fields{display:flex;flex-direction:column;gap:.4rem}
+.add-btn{width:100%;padding:.42rem;background:transparent;border:1px solid var(--border2);border-radius:4px;color:var(--muted);font-family:var(--serif);font-size:.85rem;cursor:pointer;transition:all .15s;margin-top:.2rem}
+.add-btn:hover{border-color:var(--gold);color:var(--gold2)}
+.save-btn{width:100%;padding:.4rem;background:transparent;border:1px solid var(--border);border-radius:4px;color:var(--muted);font-family:var(--mono);font-size:.7rem;cursor:pointer;transition:all .15s;margin-top:.5rem;letter-spacing:.05em}
+.save-btn:hover{border-color:var(--valid);color:var(--valid)}
+.clear-btn{width:100%;padding:.4rem;background:transparent;border:1px solid var(--border);border-radius:4px;color:var(--muted);font-family:var(--mono);font-size:.7rem;cursor:pointer;transition:all .15s;margin-top:.3rem;letter-spacing:.05em}
+.clear-btn:hover{border-color:var(--invalid);color:#c46d55}
+.auto-btn{grid-column:1/-1;background:linear-gradient(135deg,rgba(201,168,76,.12),rgba(212,139,58,.08));border-color:var(--gold)!important;color:var(--gold2)!important;font-size:.9rem!important}
+.main{display:flex;flex-direction:column;overflow:hidden;background:var(--bg)}
+.main-border{height:1px;background:linear-gradient(90deg,var(--gold),transparent);opacity:.3}
+.results{flex:1;overflow-y:auto;padding:1.5rem 2.5rem;display:flex;flex-direction:column;gap:1.25rem;min-height:0}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:rgba(0,0,0,.2)}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:4px;border:2px solid var(--bg)}
+::-webkit-scrollbar-thumb:hover{background:var(--gold)}
+.empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.5rem;text-align:center;padding:3rem;animation:fi .5s ease}
+.om{font-size:4rem;color:var(--gold);opacity:.15;animation:ss 20s linear infinite;display:block}
+@keyframes ss{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.e-ttl{font-family:var(--display);font-size:1.1rem;letter-spacing:.1em;color:var(--gold);opacity:.5}
+.e-sub{font-style:italic;font-size:.9rem;color:var(--muted);max-width:360px;line-height:1.7}
+.examples{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.eg{font-family:var(--serif);font-style:italic;font-size:.82rem;padding:.3rem .8rem;border:1px solid var(--border2);border-radius:20px;background:transparent;color:var(--muted);cursor:pointer;transition:all .15s}
+.eg:hover{border-color:var(--gold);color:var(--gold2)}
+.card{border:1px solid var(--border2);border-radius:6px;overflow:hidden;animation:fi .3s ease;background:var(--bg2)}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.c-head{padding:.6rem 1rem;background:var(--bg3);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.75rem}
+.c-mode{font-family:var(--display);font-size:.58rem;letter-spacing:.15em;color:var(--gold);text-transform:uppercase}
+.c-query{font-style:italic;font-size:.9rem;color:var(--cream);opacity:.8;flex:1}
+.sbadge{font-family:var(--mono);font-size:.65rem;padding:.18rem .5rem;border-radius:3px}
+.sv{background:rgba(74,140,74,.15);color:#6dc46d;border:1px solid rgba(74,140,74,.3)}
+.ss_{background:rgba(140,122,42,.15);color:#c4a83a;border:1px solid rgba(140,122,42,.3)}
+.si_{background:rgba(140,58,42,.15);color:#c46d55;border:1px solid rgba(140,58,42,.3)}
+.c-content{max-height:600px;overflow-y:auto;background:var(--bg2);position:relative}
+.c-body{padding:1.1rem 1.25rem 0.5rem;font-size:.95rem;line-height:1.85;color:var(--cream);opacity:.9}
+.c-justification{display:block;font-size:0.82rem;font-style:italic;color:var(--gold);opacity:.8;margin-top:0.4rem;padding:0 0.5rem;border-left:2px solid var(--gold);line-height:1.4}
+.scroll-hint{position:sticky;bottom:10px;right:10px;float:right;padding:4px 8px;background:rgba(255,215,0,0.2);border:1px solid var(--gold);border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold);font-size:12px;cursor:pointer;opacity:0.75;transition:all 0.3s;z-index:10;pointer-events:none;animation:bounce 2s infinite}
+.scroll-hint small{font-size:8px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:2px;opacity:0.8}
+@keyframes bounce { 0%, 20%, 50%, 80%, 100% {transform: translateY(0);} 40% {transform: translateY(-5px);} 60% {transform: translateY(-3px);} }
+.ct{height:2px;background:var(--border);border-radius:1px;margin:.6rem 0 .4rem;overflow:hidden}
+.cf{height:100%;border-radius:1px;transition:width .6s ease}
+.tkb{color:#6dc46d;font-family:var(--mono);font-size:.72rem}
+.tweb{color:#6da4c4;font-family:var(--mono);font-size:.72rem}
+.tunv{color:#c47a6d;font-family:var(--mono);font-size:.72rem}
+.tpk{color:var(--gold);font-weight:600}
+.tpr{color:#c4a86d;font-weight:600}
+.tvi{color:var(--gold2);font-weight:600}
+.trace-btn{padding:.45rem 1.25rem;border-top:1px solid var(--border);font-family:var(--mono);font-size:.65rem;color:var(--muted);cursor:pointer;background:var(--bg3);display:flex;align-items:center;gap:.4rem;letter-spacing:.05em;transition:color .15s}
+.trace-btn:hover{color:var(--gold)}
+.trace-body{padding:.75rem 1.25rem;border-top:1px solid var(--border);background:rgba(0,0,0,.3);font-family:var(--mono);font-size:.68rem;line-height:1.9;color:var(--muted);display:none;white-space:pre-wrap;max-height:300px;overflow-y:auto}
+.thinking-card{border:1px solid var(--border);border-radius:6px;padding:.9rem 1.2rem;background:var(--bg2);display:flex;align-items:center;gap:.75rem;animation:fi .2s ease}
+.th-txt{font-style:italic;font-size:.88rem;color:var(--muted)}
+.dots span{display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--gold);animation:dp 1.2s infinite;margin:0 1px}
+.dots span:nth-child(2){animation-delay:.2s}
+.dots span:nth-child(3){animation-delay:.4s}
+@keyframes dp{0%,80%,100%{opacity:.15}40%{opacity:1}}
+.graph-container{width:100%;overflow:visible;background:rgba(0,0,0,0.5);border-top:1px solid var(--border);padding:.75rem;display:flex;justify-content:center;min-height:120px;position:relative}
+.graph-container svg{height:auto!important;min-width:400px;margin:auto;font-size:12px!important}
+@media(max-width:700px){.workspace{grid-template-columns:1fr;grid-template-rows:auto 1fr}.sidebar{max-height:45vh;border-right:none;border-bottom:1px solid var(--border2)}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({
+  startOnLoad:false,
+  theme:'base',
+  themeVariables: {
+    primaryColor: '#101010',
+    primaryTextColor: '#f0e8d8',
+    primaryBorderColor: '#FFD700',
+    lineColor: '#FFD700',
+    secondaryColor: '#1a1815',
+    tertiaryColor: '#101010',
+    fontFamily: '"JetBrains Mono", sans-serif'
+  },
+  flowchart:{
+    useMaxWidth:false,
+    htmlLabels:true,
+    curve:'basis',
+    padding:10,
+    nodeSpacing:40,
+    rankSpacing:40
+  }
+});</script>
+</head>
+<body>
+<header>
+  <div><div class="logo">NYĀYA</div><div class="logo-sub">Pramāṇa Inference Engine</div></div>
+  <div class="divv"></div>
+  <div class="kb-status">
+    <div class="kb-item"><span class="kb-num" id="kbF">—</span><span class="kb-lbl">Facts</span></div>
+    <div class="kb-item"><span class="kb-num" id="kbR">—</span><span class="kb-lbl">Rules</span></div>
+  </div>
+  <div class="llm-badge"><div class="llm-dot" id="llmD"></div><span id="llmL">LLM —</span></div>
+</header>
+
+<div class="workspace">
+  <div class="sidebar">
+    <div class="sb-sec">
+      <div class="sb-ttl">Mode</div>
+      <div class="mode-grid">
+        <button class="mode-btn auto-btn active" id="m-AUTO" onclick="setMode('AUTO')"><span class="mi">⚡</span>Nyāya AUTO</button>
+        <button class="mode-btn" id="m-ASK_LLM" onclick="setMode('ASK_LLM')"><span class="mi">🧠</span>Ask LLM</button>
+        <button class="mode-btn" id="m-QUERY" onclick="setMode('QUERY')"><span class="mi">📋</span>Query KB</button>
+        <button class="mode-btn" id="m-ANALYZE" onclick="setMode('ANALYZE')"><span class="mi">🔍</span>Analyze</button>
+        <button class="mode-btn" id="m-VIPAREETA" onclick="setMode('VIPAREETA')"><span class="mi">🌌</span>Vipareeta</button>
+      </div>
+    </div>
+    <div class="sb-sec">
+      <div class="sb-ttl">Query</div>
+      <textarea class="q-input" id="qIn" placeholder="Enter your question..." onkeydown="hk(event)"></textarea>
+      <div class="btn-grid">
+        <button class="sub-btn" id="subB" onclick="submit()">SUBMIT</button>
+        <button class="sec-btn" onclick="clearAll()">CLEAR</button>
+      </div>
+    </div>
+    <div class="sb-sec">
+      <div class="sb-ttl">Add Fact</div>
+      <div class="fact-fields">
+        <input class="f-input" id="fTx" placeholder="Fact statement...">
+        <div class="f-row">
+          <select class="f-input" id="fTy">
+            <option value="testimony">Shabda</option>
+            <option value="inference">Anumana</option>
+            <option value="perception">Pratyaksha</option>
+            <option value="comparison">Upamana</option>
+          </select>
+          <input class="f-input" id="fCf" type="number" min="0" max="1" step="0.05" value="0.85">
+        </div>
+        <input class="f-input" id="fSr" placeholder="Source...">
+        <button class="add-btn" onclick="addFact()">+ Add to Knowledge Base</button>
+      </div>
+      <button class="save-btn" onclick="saveKB()">SAVE KNOWLEDGE BASE</button>
+      <button class="clear-btn" onclick="clearAll()">✕  CLEAR RESULTS</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="main-border"></div>
+    <div class="results" id="res">
+      <div class="empty" id="emEl">
+        <span class="om">ॐ</span>
+        <div class="e-ttl">PRAMĀṆA ENGINE</div>
+        <div class="e-sub">Every conclusion demands its justification. Ask a question — the engine reasons through evidence, inference, and testimony.</div>
+        <div class="examples">
+          <button class="eg" onclick="quick('Is Socrates mortal?','ASK_LLM')">Is Socrates mortal?</button>
+          <button class="eg" onclick="quick('Does smoke indicate fire?','ANALYZE')">Smoke → fire?</button>
+          <button class="eg" onclick="quick('What is knowledge?','VIPAREETA')">What is knowledge? ✦</button>
+          <button class="eg" onclick="quick('Is democracy the best system?','VIPAREETA')">Democracy best? ✦</button>
+          <button class="eg" onclick="quick('Socrates is mortal','QUERY')">Query: Socrates</button>
+          <button class="eg" onclick="quick('Is climate change real?','ASK_LLM')">Climate change?</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const API=window.location.origin;
+let mode='AUTO',busy=false;
+const MM={AUTO:{l:'Nyāya Auto',a:'AUTO'},ASK_LLM:{l:'Ask LLM',a:'ASK_LLM'},QUERY:{l:'Query KB',a:'QUERY'},ANALYZE:{l:'Analyze',a:'ANALYZE'},VIPAREETA:{l:'Vipareeta',a:'ANTIGRAVITY'}};
+const HH={AUTO:'Auto-analyze — KB + inference + Pramāṇa synthesis in one pass...',ASK_LLM:'Ask anything — answered with KB + web evidence...',QUERY:'Check if a claim exists in knowledge base...',ANALYZE:'Deep Pramāṇa analysis with confidence breakdown...',VIPAREETA:'Vipareeta — find the inverted truth...'};
+
+window.onload=()=>{loadSt();setInterval(loadSt,8000)};
+
+async function loadSt(){
+  try{
+    const d=await fetch(`${API}/api/status`).then(r=>r.json());
+    document.getElementById('kbF').textContent=d.facts??'—';
+    document.getElementById('kbR').textContent=d.rules??'—';
+    document.getElementById('llmL').textContent=`LLM ${d.llm?'ON':'OFF'}`;
+    document.getElementById('llmD').className=`llm-dot${d.llm?' on':''}`;
+  }catch{}
+}
+
+function setMode(m){
+  mode=m;
+  Object.keys(MM).forEach(k=>document.getElementById('m-'+k)?.classList.toggle('active',k===m));
+  document.getElementById('qIn').placeholder=HH[m]||'...';
+}
+
+function clearAll(){
+  document.getElementById('qIn').value='';
+  const res=document.getElementById('res');
+  res.innerHTML='';
+  const em=document.createElement('div');em.className='empty';em.id='emEl';
+  em.innerHTML=`<span class="om">ॐ</span><div class="e-ttl">PRAMĀṆA ENGINE</div><div class="e-sub">Every conclusion demands its justification. Ask a question — the engine reasons through evidence, inference, and testimony.</div><div class="examples"><button class="eg" onclick="quick('Is Socrates mortal?','AUTO')">Is Socrates mortal?</button><button class="eg" onclick="quick('Does smoke indicate fire?','ANALYZE')">Smoke → fire?</button><button class="eg" onclick="quick('What is knowledge?','VIPAREETA')">What is knowledge? ✦</button><button class="eg" onclick="quick('Is democracy the best system?','VIPAREETA')">Democracy best? ✦</button><button class="eg" onclick="quick('Socrates is mortal','QUERY')">Query: Socrates</button><button class="eg" onclick="quick('Is climate change real?','ASK_LLM')">Climate change?</button></div>`;
+  res.appendChild(em);
+  toast('System cleared');
+}
+
+async function submit(){
+  const q=document.getElementById('qIn').value.trim();
+  if(!q||busy)return;
+  document.getElementById('qIn').value='';
+  await run(mode,q);
+}
+
+async function quick(q,m){setMode(m);await run(m,q);}
+
+async function run(m,arg){
+  busy=true;document.getElementById('subB').disabled=true;
+  document.getElementById('emEl')?.remove();
+  const tk=addTk(MM[m]?.l||m,arg);
+  try{
+    const d=await fetch(`${API}/api/query`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cmd:MM[m]?.a||m,arg})}).then(r=>r.json());
+    tk.remove();renderCard(MM[m]?.l||m,arg,d);
+    if(d.graph_data) renderG(d.graph_data, `g${Date.now()}`);
+  }catch(e){tk.remove();renderCard('Error',arg,{answer:`Error: ${e.message}`}); console.error(e);}
+  busy=false;document.getElementById('subB').disabled=false;
+}
+function renderCard(ml,query,d){
+  const w=document.getElementById('res');
+  const c=document.createElement('div');c.className='card';
+  const sb=d.status?`<span class="sbadge ${d.status==='VALID'?'sv':d.status==='SUSPENDED'?'ss_':'si_'}">${d.status}</span>`:'';
+  const body=fmtBody(d);
+  const tid='tr'+Date.now();
+  const gid='gr'+Date.now();
+  const hasT=d.trace&&d.trace.length;
+  const hasG=d.graph_data;
+  c.innerHTML=`
+    <div class="c-head">
+      <div style="flex:1">
+        <span class="c-mode">${ml}</span><span class="c-query">${esc(query)}</span>
+        ${d.justification?`<div class="c-justification">${esc(d.justification)}</div>`:''}
+      </div>
+      ${sb}
+    </div>
+    <div class="c-content">
+      <div class="c-body">${body}</div>
+      ${hasG?`<div class="graph-container" id="${gid}"></div>`:''}
+      ${hasG?`<div class="scroll-hint"><small>scroll down</small>↓</div>`:''}
+    </div>
+    <div style="display:flex;gap:0">
+      ${hasT?`<div class="trace-btn" style="flex:1" onclick="togT('${tid}')">▸ TRACE (${d.trace.length})</div>`:''}
+      ${d.json_trace?`<div class="trace-btn" style="flex:1;border-left:1px solid var(--border)" onclick="togT('${tid}_json')">▸ JSON EXPORT</div>`:''}
+    </div>
+    <div class="trace-body" id="${tid}">${esc(d.trace.map(t=>typeof t==='string'?t:JSON.stringify(t)).join('\n'))}</div>
+    ${d.json_trace?`<div class="trace-body" id="${tid}_json" style="background:rgba(20,20,30,0.8)">${esc(JSON.stringify(d.json_trace,null,2))}</div>`:''}
+  `;
+  w.appendChild(c);w.scrollTop=w.scrollHeight;
+  if(hasG) setTimeout(()=>renderG(d.graph_data, gid), 10);
+}
+
+function renderG(gd, id){
+  const el=document.getElementById(id);
+  if(!el) return;
+  let m = 'flowchart TD\n';
+  const nodeIdMap = new Map();
+  const usedIds = new Set();
+  const redEdges = [];
+  let edgeIndex = 0;
+
+  gd.nodes.forEach((n, i)=>{
+    const safeId = toMermaidId(n.id ?? `node_${i}`, usedIds);
+    nodeIdMap.set(String(n.id ?? `node_${i}`), safeId);
+
+    m += `  ${safeId}["${escMermaid(n.label)}"]\n`;
+
+    const classes = [];
+    if(n.type==='fact') classes.push('fact');
+    if(n.type==='rule') classes.push('rule');
+    if(n.type==='conclusion') classes.push('conclusion');
+    if(n.level) classes.push('lev' + n.level);
+    if(classes.length) m += `  class ${safeId} ${classes.join(',')};\n`;
+  });
+
+  gd.edges.forEach(e=>{
+    const src = nodeIdMap.get(String(e.source)) || toMermaidId(e.source, usedIds);
+    const dst = nodeIdMap.get(String(e.target)) || toMermaidId(e.target, usedIds);
+    const label = e.label ? escMermaidEdgeLabel(e.label) : '';
+
+    if(e.style==='dotted'){
+      m += label
+        ? `  ${src} -. ${label} .-> ${dst}\n`
+        : `  ${src} -.-> ${dst}\n`;
+    }else{
+      m += label
+        ? `  ${src} -- ${label} --> ${dst}\n`
+        : `  ${src} --> ${dst}\n`;
+    }
+
+    if(e.color==='red') redEdges.push(edgeIndex);
+    edgeIndex += 1;
+  });
+
+  redEdges.forEach(i=>{
+    m += `  linkStyle ${i} stroke:#c46d55,stroke-width:2px,color:#c46d55\n`;
+  });
+
+  // Black & Gold Theme Enforcement
+  m += '  classDef fact fill:#101010,stroke:#FFD700,color:#f0e8d8,rx:2,ry:2\n';
+  m += '  classDef rule fill:#1a1815,stroke:#FFD700,color:#f0e8d8,stroke-dasharray: 4 4,rx:2,ry:2\n';
+  m += '  classDef conclusion fill:#101010,stroke:#FFD700,color:#FFD700,stroke-width:2.5px,rx:2,ry:2\n';
+  
+  // Neon Reasoning Path Styling
+  m += '  classDef lev1 fill:#101010,stroke:#39FF14,color:#39FF14\n';   // Neon Green start
+  m += '  classDef lev4 fill:#101010,stroke:#FFD700,color:#FFD700\n';   // Gold end
+  
+  // Standard link style (Neon Gold)
+  m += `  linkStyle default stroke:#FFD700,stroke-width:1.5px,color:#f0e8d8\n`;
+  
+  mermaid.render(id+'_svg', m).then(({svg})=>{
+    el.innerHTML = svg;
+  }).catch(e => {
+    el.innerHTML = `<div style="color:var(--invalid);font-size:0.7rem;padding:0.5rem">Graph Render Error: ${esc(e.message)}</div>`;
+  });
+}
+
+function fmtBody(d){
+  if(d.type==='query'&&d.status){
+    const p=Math.round((d.confidence||0)*100);
+    const cl=(d.confidence||0)>=.7?'#4a8c4a':(d.confidence||0)>=.4?'#8c7a2a':'#8c3a2a';
+    return `<div class="ct"><div class="cf" style="width:${p}%;background:${cl}"></div></div>${fmtT(esc(d.answer||`${d.status} · conf: ${d.confidence}`))}`;
+  }
+  return fmtT(esc(d.answer||JSON.stringify(d,null,2)));
+}
+
+function fmtT(h){
+  h=h.replace(/\[KB:verified\]/g,'<span class="tkb">[KB:verified]</span>');
+  h=h.replace(/\[WEB:testimony\]/g,'<span class="tweb">[WEB:testimony]</span>');
+  h=h.replace(/\[UNVERIFIED\]/g,'<span class="tunv">[UNVERIFIED]</span>');
+  h=h.replace(/🎯 PAKSHA[:\s]*/g,'<span class="tpk">🎯 PAKSHA: </span>');
+  h=h.replace(/⚡ PRATIKULA[:\s]*/g,'<span class="tpr">⚡ PRATIKULA: </span>');
+  h=h.replace(/🌌 VIPAREETA[:\s]*/g,'<span class="tvi">🌌 VIPAREETA: </span>');
+  h=h.replace(/\[ATTRACTOR\]:/g,'<span class="tpk">[PAKSHA]:</span>');
+  h=h.replace(/\[ESCAPE\]:/g,'<span class="tpr">[PRATIKULA]:</span>');
+  h=h.replace(/\[ANSWER\]:/g,'<span class="tvi">[VIPAREETA]:</span>');
+  h=h.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+  h=h.replace(/\n/g,'<br>');
+  return h;
+}
+
+function addTk(m,q){
+  const el=document.createElement('div');el.className='thinking-card';
+  el.innerHTML=`<div class="dots"><span></span><span></span><span></span></div><span class="th-txt">Reasoning about: <em>${esc(q)}</em></span>`;
+  document.getElementById('res').appendChild(el);
+  document.getElementById('res').scrollTop=99999;
+  return el;
+}
+
+function togT(id){const el=document.getElementById(id);el.style.display=el.style.display==='block'?'none':'block';}
+
+async function addFact(){
+  const tx=document.getElementById('fTx').value.trim();
+  if(!tx)return;
+  const ty=document.getElementById('fTy').value,cf=document.getElementById('fCf').value,sr=document.getElementById('fSr').value.trim()||ty;
+  await run('ADD_FACT',`"${tx}" ${sr} ${cf}`);
+  document.getElementById('fTx').value='';
+  loadSt();toast('Fact added to knowledge base');
+}
+
+async function saveKB(){
+  await fetch(`${API}/api/query`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cmd:'SAVE',arg:''})});
+  toast('Knowledge base saved');
+}
+
+function toast(msg){
+  const t=document.createElement('div');t.className='toast';t.textContent=msg;
+  document.body.appendChild(t);setTimeout(()=>t.remove(),2500);
+}
+
+function hk(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();submit();}}
+function toMermaidId(raw, used){
+  let id = String(raw ?? 'node').replace(/[^A-Za-z0-9_]/g,'_');
+  if(!/^[A-Za-z_]/.test(id)) id = 'n_' + id;
+  if(!id) id = 'node';
+  let finalId = id, n = 1;
+  while(used.has(finalId)){
+    finalId = `${id}_${n}`;
+    n += 1;
+  }
+  used.add(finalId);
+  return finalId;
+}
+function escMermaid(s){
+  return String(s ?? '').replace(/\\/g,'\\\\').replace(/"/g,'\\"').replace(/\n/g,' ');
+}
+function escMermaidEdgeLabel(s){
+  return String(s ?? '')
+    .replace(/\|/g,'/')
+    .replace(/\\/g,'/')
+    .replace(/\"/g,"'")
+    .replace(/[\n\r]+/g,' ')
+    .replace(/\s+/g,' ')
+    .trim();
+}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+</script>
+</body>
+</html>

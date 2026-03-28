@@ -1,0 +1,169 @@
+{
+  "facts": {
+    "sky is blue": {
+      "statement": "Sky is blue",
+      "is_true": true,
+      "evidence": {
+        "source": "pratyaksa",
+        "trace": "Direct observation",
+        "confidence": 0.95,
+        "reliability": 1.0,
+        "timestamp": 1774693630.1186814,
+        "source_hash": null
+      },
+      "source": "pratyaksa",
+      "trust": 0.95
+    },
+    "fire produces smoke": {
+      "statement": "Fire produces smoke",
+      "is_true": true,
+      "evidence": {
+        "source": "pratyaksa",
+        "trace": "Direct observation",
+        "confidence": 0.95,
+        "reliability": 1.0,
+        "timestamp": 1774693630.1187034,
+        "source_hash": null
+      },
+      "source": "pratyaksa",
+      "trust": 0.95
+    },
+    "smoke indicates fire": {
+      "statement": "Smoke indicates fire",
+      "is_true": true,
+      "evidence": {
+        "source": "anumana",
+        "trace": "Vyapti (pervasion)",
+        "confidence": 0.9,
+        "reliability": 1.0,
+        "timestamp": 1774693630.118713,
+        "source_hash": null
+      },
+      "source": "anumana",
+      "trust": 0.9
+    },
+    "mountain has fire": {
+      "statement": "Mountain has fire",
+      "is_true": true,
+      "evidence": {
+        "source": "anumana",
+        "trace": "Smoke on mountain",
+        "confidence": 0.85,
+        "reliability": 1.0,
+        "timestamp": 1774693630.1187189,
+        "source_hash": null
+      },
+      "source": "anumana",
+      "trust": 0.85
+    },
+    "valid knowledge requires evidence": {
+      "statement": "Valid knowledge requires evidence",
+      "is_true": true,
+      "evidence": {
+        "source": "sabda",
+        "trace": "Nyāya Sūtra 1.1.1",
+        "confidence": 0.92,
+        "reliability": 1.0,
+        "timestamp": 1774693630.1187246,
+        "source_hash": null
+      },
+      "source": "sabda",
+      "trust": 0.92
+    },
+    "perception is the primary pramana": {
+      "statement": "Perception is the primary pramana",
+      "is_true": true,
+      "evidence": {
+        "source": "sabda",
+        "trace": "Gautama Nyāya Sūtra",
+        "confidence": 0.9,
+        "reliability": 1.0,
+        "timestamp": 1774693630.1187344,
+        "source_hash": null
+      },
+      "source": "sabda",
+      "trust": 0.9
+    },
+    "all men are mortal": {
+      "statement": "All men are mortal",
+      "is_true": true,
+      "evidence": {
+        "source": "anumana",
+        "trace": "Universal generalisation",
+        "confidence": 0.9,
+        "reliability": 1.0,
+        "timestamp": 1774693630.118739,
+        "source_hash": null
+      },
+      "source": "anumana",
+      "trust": 0.9
+    },
+    "socrates is a man": {
+      "statement": "Socrates is a man",
+      "is_true": true,
+      "evidence": {
+        "source": "pratyaksa",
+        "trace": "Historical record",
+        "confidence": 0.9,
+        "reliability": 1.0,
+        "timestamp": 1774693630.1187432,
+        "source_hash": null
+      },
+      "source": "pratyaksa",
+      "trust": 0.9
+    },
+    "socrates is mortal": {
+      "statement": "Socrates is mortal",
+      "is_true": true,
+      "evidence": {
+        "source": "anumana",
+        "trace": "Derived from syllogism",
+        "confidence": 0.85,
+        "reliability": 1.0,
+        "timestamp": 1774693630.118747,
+        "source_hash": null
+      },
+      "source": "anumana",
+      "trust": 0.85
+    },
+    "knowledge by absence is valid": {
+      "statement": "Knowledge by absence is valid",
+      "is_true": true,
+      "evidence": {
+        "source": "sabda",
+        "trace": "Nyāya Sūtra",
+        "confidence": 0.8,
+        "reliability": 1.0,
+        "timestamp": 1774693630.1187496,
+        "source_hash": null
+      },
+      "source": "sabda",
+      "trust": 0.8
+    }
+  },
+  "rules": [
+    {
+      "antecedent": "Smoke",
+      "consequent": "Fire present",
+      "vyapti_score": 0.9,
+      "source": "anumana",
+      "trust_score": 1.0,
+      "is_active": true,
+      "vipaksha": []
+    },
+    {
+      "antecedent": "All men are mortal; Socrates is a man",
+      "consequent": "Socrates is mortal",
+      "vyapti_score": 0.9,
+      "source": "anumana",
+      "trust_score": 1.0,
+      "is_active": true,
+      "vipaksha": []
+    }
+  ],
+  "last_query": {
+    "statement": "Does smoke indicate fire?",
+    "status": "VALID",
+    "confidence": 0.9
+  }
+}
