@@ -13,7 +13,7 @@ from __future__ import annotations
 import math
 from typing import Dict, List, Optional, Set, Tuple
 
-from .knowledge_base import KnowledgeBase, _norm
+from .knowledge_base import KnowledgeBase, _norm, _idx_words
 from .models import Pramana, QueryResult, Node, Edge, GraphData
 from .conflict_resolver import ConflictResolver
 
@@ -186,36 +186,44 @@ class InferenceEngine:
         similar = self.kb.search_facts(statement, top_k=5)
         if similar:
             trace.append(f"[UPAMANA] Fuzzy match: {len(similar)} related facts found.")
-            best = similar[0]
+            
+            # Re-calculate similarity carefully here
+            best_fact = similar[0]
+            q_w = _idx_words(_norm(statement))
+            f_w = _idx_words(_norm(best_fact.statement))
+            sim = len(q_w & f_w) / len(q_w | f_w) if (q_w | f_w) else 0.0
+            
+            # The final confidence is a product of match similarity and fact confidence
+            conf = best_fact.evidence.confidence * sim
             
             # User requirement: If > 85%, then VALID
-            raw_conf = best.evidence.confidence
-            if raw_conf > 0.85:
-                conf = raw_conf
+            if conf >= VALID_THRESHOLD:
                 st = "VALID"
-                p_val = Pramana.SABDA.value # Explicitly stated as Sabda if highly confident
-                trace.append(f"⚖️ [NYAYA] High-confidence match (>85%) promoted to VALID Sabda Pramāṇa.")
-            else:
-                conf = raw_conf * 0.45
+                p_val = Pramana.SABDA.value
+                trace.append(f"⚖️ [NYAYA] High-confidence match ({conf:.0%}) promoted to VALID Sabda Pramāṇa.")
+                justification = f"The conclusion is Valid because a highly similar and verified record was found in the Knowledge Base."
+            elif conf >= SUSPENDED_THRESHOLD:
                 st = "SUSPENDED"
                 p_val = Pramana.UPAMANA.value
+                justification = f"Judgement is Suspended because the match is only partial ({sim:.0%}) or the evidence reliability is insufficient."
+            else:
+                st = "UNJUSTIFIED"
+                p_val = Pramana.ANUPALABDHI.value
+                justification = f"Rejected because no high-confidence evidence or similar records were found in the Knowledge Base."
 
             answer = (
                 f"{'[KB:verified]' if st=='VALID' else '[UNVERIFIED]'} Factual match found via Upamana/Sabda:\n"
-                f"'{best.statement}' [{best.evidence.source.value}, {best.evidence.confidence:.0%}]"
+                f"'{best_fact.statement}' [{best_fact.evidence.source.value}, {best_fact.evidence.confidence:.0%}, similarity: {sim:.0%}]"
             )
             
             self._id_counter = 0
-            ev_id = self._gen_id() # Level 1
-            ch_id = self._gen_id() # Level 2
-            ru_id = self._gen_id() # Level 3
-            co_id = self._gen_id() # Level 4
+            ev_id, ch_id, ru_id, co_id = self._gen_id(), self._gen_id(), self._gen_id(), self._gen_id()
 
             gd = GraphData(
                 nodes=[
                     Node(ev_id, _safe_label(f"Evidence: {statement}"), "fact", st.lower(), level=1),
-                    Node(ch_id, _safe_label(f"Epistemic Check: {best.evidence.source.value.upper()} Verified"), "fact", st.lower(), level=2),
-                    Node(ru_id, _safe_label(f"Logic Rule: {best.statement}"), "rule", "valid", level=3),
+                    Node(ch_id, _safe_label(f"Epistemic Check: {best_fact.evidence.source.value.upper()} Verified"), "fact", st.lower(), level=2),
+                    Node(ru_id, _safe_label(f"Logic Rule: {best_fact.statement}"), "rule", "valid", level=3),
                     Node(co_id, _safe_label(f"Conclusion: {st}"), "conclusion", st.lower(), level=4)
                 ],
                 edges=[
@@ -227,12 +235,12 @@ class InferenceEngine:
             
             j_trace = {
                 "confidence": conf,
-                "match_type": "fuzzy",
-                "best_match": best.statement,
+                "match_similarity": sim,
+                "best_match": best_fact.statement,
                 "sutra": "Upamana-Sutra"
             }
 
-            result = QueryResult(st, statement, conf, answer, trace, p_val, gd, j_trace)
+            result = QueryResult(st, statement, conf, answer, trace, p_val, gd, j_trace, justification_text=justification)
             self._cache[key] = result
             return result
 

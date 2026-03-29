@@ -92,10 +92,14 @@ _engine_lock = threading.Lock()
 
 # The HTML file is looked for relative to the server's CWD or parent dirs.
 _HTML_SEARCH_PATHS = [
+    Path("ui/index.html"),
+    Path("ui/index(1).html"),
     Path("index.html"),
-    Path("index(1).html"),
-    Path("../index.html"),
-    Path("../index(1).html"),
+]
+
+_POSTER_SEARCH_PATHS = [
+    Path("ui/poster.html"),
+    Path("poster.html"),
 ]
 
 
@@ -337,6 +341,14 @@ class _Handler(BaseHTTPRequestHandler):
                     self._file(candidate, "text/html; charset=utf-8")
                     return
             self._json({"error": "index.html not found. Place it beside the prona/ folder."}, 404)
+            return
+
+        if path in ("/poster", "/poster.html"):
+            for candidate in _POSTER_SEARCH_PATHS:
+                if candidate.exists():
+                    self._file(candidate, "text/html; charset=utf-8")
+                    return
+            self._json({"error": "poster.html not found. Place it beside the prona/ folder."}, 404)
             return
 
         self.send_error(404, "Not found")
